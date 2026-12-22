@@ -1,0 +1,3127 @@
+{
+  "schemaVersion": 1,
+  "appLinksEnabled": false,
+  "updated": "2026-12-22",
+  "exams": [
+    {
+      "id": "tyt",
+      "name": "TYT"
+    },
+    {
+      "id": "ayt",
+      "name": "AYT"
+    },
+    {
+      "id": "ydt",
+      "name": "YDT"
+    },
+    {
+      "id": "kpss",
+      "name": "KPSS"
+    },
+    {
+      "id": "lgs",
+      "name": "LGS"
+    }
+  ],
+  "collections": [
+    {
+      "id": "ayt-matematik",
+      "title": "AYT Matematik",
+      "subject": "Matematik",
+      "exam": "ayt",
+      "color": "#559EFF",
+      "description": "Fonksiyonlar, polinomlar, parabol, olasılık, trigonometri, diziler, limit, türev ve integral. Geometri ayrı koleksiyondadır.",
+      "updated": "2026-12-22",
+      "topics": [
+        "Matematiksel temel > Mantık ve kümeler",
+        "Matematiksel temel > Sayı kümeleri, aralıklar ve mutlak değer",
+        "Matematiksel temel > Üslü ve köklü ifadeler",
+        "Matematiksel temel > Özdeşlikler ve çarpanlara ayırma",
+        "Matematiksel temel > Koordinat düzlemi, eğim ve doğru denklemi",
+        "Fonksiyonlar > Fonksiyon kavramı, tanım ve görüntü kümesi",
+        "Fonksiyonlar > Fonksiyon türleri ve özellikleri",
+        "Fonksiyonlar > Fonksiyonlarda işlemler ve parçalı fonksiyonlar",
+        "Fonksiyonlar > Bileşke fonksiyon",
+        "Fonksiyonlar > Ters fonksiyon",
+        "Fonksiyonlar > Fonksiyon grafikleri ve dönüşümleri",
+        "Polinomlar > Polinom kavramı, derece ve katsayılar",
+        "Polinomlar > Polinomlarda işlemler ve eşitlik",
+        "Polinomlar > Polinomlarda bölme",
+        "Polinomlar > Kalan ve çarpan teoremleri",
+        "Polinomlar > Polinom oluşturma ve kök ilişkileri",
+        "İkinci dereceden denklemler ve karmaşık sayılar > İkinci dereceden denklemlerin çözümü",
+        "İkinci dereceden denklemler ve karmaşık sayılar > Diskriminant ve köklerin durumu",
+        "İkinci dereceden denklemler ve karmaşık sayılar > Kökler ve katsayılar arasındaki ilişkiler",
+        "İkinci dereceden denklemler ve karmaşık sayılar > Karmaşık sayılar ve karmaşık kökler",
+        "Parabol > Parabolün grafiği ve temel özellikleri",
+        "Parabol > Tepe noktası ve simetri ekseni",
+        "Parabol > Parabol denklemi oluşturma",
+        "Parabol > Parabol ve doğrunun birbirine göre durumu",
+        "Parabol > Parabolde maksimum, minimum ve modelleme",
+        "Denklem sistemleri ve eşitsizlikler > İkinci dereceden denklem sistemleri",
+        "Denklem sistemleri ve eşitsizlikler > Kritik noktalar ve işaret tablosu",
+        "Denklem sistemleri ve eşitsizlikler > Polinom ve rasyonel eşitsizlikler",
+        "Denklem sistemleri ve eşitsizlikler > Mutlak değerli eşitsizlikler ve eşitsizlik sistemleri",
+        "Sayma ve binom > Sayma ilkeleri ve faktöriyel",
+        "Sayma ve binom > Permütasyon ve sıralama",
+        "Sayma ve binom > Kombinasyon ve seçim",
+        "Sayma ve binom > Binom açılımı ve Pascal üçgeni",
+        "Olasılık > Örnek uzay, olaylar ve temel olasılık",
+        "Olasılık > Koşullu olasılık",
+        "Olasılık > Bağımlı, bağımsız ve ayrık olaylar",
+        "Olasılık > Bileşik olaylar, olasılık ağaçları ve Bayes",
+        "Trigonometri > Yönlü açılar, derece ve radyan",
+        "Trigonometri > Birim çember ve trigonometrik fonksiyonlar",
+        "Trigonometri > Temel özdeşlikler ve indirgeme",
+        "Trigonometri > Sinüs ve kosinüs teoremleri",
+        "Trigonometri > Toplam, fark ve iki kat açı formülleri",
+        "Trigonometri > Trigonometrik grafikler, periyot ve ters fonksiyonlar",
+        "Trigonometri > Trigonometrik denklemler",
+        "Üstel fonksiyon ve logaritma > Üstel fonksiyon ve grafiği",
+        "Üstel fonksiyon ve logaritma > Logaritmanın tanımı ve özellikleri",
+        "Üstel fonksiyon ve logaritma > Logaritmik fonksiyon ve grafiği",
+        "Üstel fonksiyon ve logaritma > Üstel ve logaritmik denklemler",
+        "Üstel fonksiyon ve logaritma > Üstel ve logaritmik eşitsizlikler ve modelleme",
+        "Diziler > Dizi kavramı ve genel terim",
+        "Diziler > İndirgeme bağıntıları ve örüntüler",
+        "Diziler > Aritmetik diziler",
+        "Diziler > Geometrik diziler",
+        "Diziler > Dizi toplamları ve modelleme",
+        "Limit ve süreklilik > Limit kavramı, sağdan ve soldan limit",
+        "Limit ve süreklilik > Limit kuralları ve cebirsel işlemler",
+        "Limit ve süreklilik > Belirsizlikler ve limit hesaplama",
+        "Limit ve süreklilik > Parçalı fonksiyonlarda ve sonsuzda limit",
+        "Limit ve süreklilik > Süreklilik ve süreksizlik türleri",
+        "Türev > Ortalama ve anlık değişim hızı",
+        "Türev > Türevin tanımı ve türevlenebilirlik",
+        "Türev > Temel türev alma kuralları",
+        "Türev > Çarpım ve bölümün türevi",
+        "Türev > Bileşke fonksiyonun türevi ve zincir kuralı",
+        "Türevin uygulamaları > Teğet ve normal doğruları",
+        "Türevin uygulamaları > Artan ve azalan fonksiyonlar",
+        "Türevin uygulamaları > Yerel ve mutlak ekstremumlar",
+        "Türevin uygulamaları > Türevle grafik çizimi ve yorumlama",
+        "Türevin uygulamaları > Maksimum, minimum ve optimizasyon problemleri",
+        "İntegral > İlkel fonksiyon ve belirsiz integral",
+        "İntegral > Temel integral alma kuralları",
+        "İntegral > Değişken değiştirme yöntemi",
+        "İntegral > Riemann toplamı ve belirli integral",
+        "İntegral > Belirli integralin özellikleri ve temel teorem",
+        "İntegralin uygulamaları > İşaretli integral ve geometrik alan",
+        "İntegralin uygulamaları > Grafik ile koordinat eksenleri arasındaki alan",
+        "İntegralin uygulamaları > İki eğri arasında kalan alan",
+        "İntegralin uygulamaları > İntegral, net değişim ve grafik yorumlama"
+      ],
+      "status": "published",
+      "featured": true,
+      "version": 66,
+      "file": "dosyalar/ayt-matematik/v66.balpy",
+      "sizeBytes": 787677,
+      "sha256": "80fec7d1cf0b3c356160a1c8428f98f1cc1e4fa89ae971af018cc3a3e1a281eb",
+      "counts": {
+        "notes": 224,
+        "cards": 145,
+        "questions": 643,
+        "tasks": 384
+      },
+      "sample": {
+        "card": {
+          "front": "(p ∧ q)′",
+          "back": "p′ ∨ q′"
+        },
+        "question": {
+          "stem": "Aşağıdakilerden hangisi **yanlış** bir önermedir?",
+          "choices": [
+            "Bugün hava ne kadar güzel!",
+            "21 asal bir sayıdır.",
+            "$x+1=4$",
+            "2 en küçük asal sayıdır.",
+            "Lütfen sessiz ol."
+          ],
+          "solution": "Yanlış önerme B'dir.",
+          "answer": 1
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "tyt-matematik",
+      "title": "TYT Matematik",
+      "exam": "tyt",
+      "subject": "Matematik",
+      "color": "#559EFF",
+      "description": "Sayılar, cebir, problemler, veri analizi ve olasılık.",
+      "topics": [
+        "Temel kavramlar > Sayı kümeleri ve işlem önceliği",
+        "Temel kavramlar > Tek, çift ve ardışık sayılar",
+        "Temel kavramlar > Sayı basamakları",
+        "Bölme ve bölünebilme > Bölme, kalan ve bölünebilme kuralları",
+        "Bölme ve bölünebilme > Asal çarpanlar, bölen sayısı ve faktöriyel",
+        "Bölme ve bölünebilme > EBOB ve EKOK",
+        "Rasyonel sayılar ve eşitsizlikler > Kesirler ve ondalık gösterim",
+        "Rasyonel sayılar ve eşitsizlikler > Basit eşitsizlikler ve aralıklar",
+        "Rasyonel sayılar ve eşitsizlikler > Mutlak değer",
+        "Cebirsel ifadeler > Üslü sayılar",
+        "Cebirsel ifadeler > Köklü sayılar",
+        "Cebirsel ifadeler > Çarpanlara ayırma ve özdeşlikler",
+        "Oran, orantı ve denklemler > Oran, orantı ve ortalamalar",
+        "Oran, orantı ve denklemler > Birinci dereceden denklemler ve sistemler",
+        "Problemler > Sayı problemleri",
+        "Problemler > Kesir problemleri",
+        "Problemler > Yaş problemleri",
+        "Problemler > Yüzde ve faiz problemleri",
+        "Problemler > Kâr, zarar ve indirim problemleri",
+        "Problemler > Karışım problemleri",
+        "Problemler > Tarife ve maliyet karşılaştırmaları",
+        "Problemler > İşçi ve havuz problemleri",
+        "Problemler > Hareket ve ortalama sürat problemleri",
+        "Veri ve grafik > Tablo ve grafik okuma",
+        "Veri ve grafik > İki yönlü tablolar",
+        "Veri ve grafik > Merkezi eğilim ve yayılım ölçüleri",
+        "Akıl yürütme > Rutin olmayan problemler",
+        "Akıl yürütme > Örüntü ve süreç problemleri",
+        "Mantık ve kümeler > Önermeler ve niceleyiciler",
+        "Mantık ve kümeler > Kümeler ve küme problemleri",
+        "Fonksiyonlar > Kartezyen çarpım ve bağıntılar",
+        "Fonksiyonlar > Fonksiyon türleri, bileşke ve ters fonksiyon",
+        "Polinomlar ve ikinci derece denklemler > Polinomlar",
+        "Polinomlar ve ikinci derece denklemler > İkinci dereceden denklemler",
+        "Polinomlar ve ikinci derece denklemler > Karmaşık sayılara giriş",
+        "Sayma ve olasılık > Toplama ve çarpma ilkeleri",
+        "Sayma ve olasılık > Permütasyon ve sıralama",
+        "Sayma ve olasılık > Kombinasyon",
+        "Sayma ve olasılık > Binom ve Pascal üçgeni",
+        "Sayma ve olasılık > Olasılık"
+      ],
+      "updated": "2026-12-22",
+      "status": "published",
+      "featured": true,
+      "version": 50,
+      "file": "dosyalar/tyt-matematik/v50.balpy",
+      "sizeBytes": 704451,
+      "sha256": "d73b49ae2fd421a597f6e0e1e2bf6767dad3a48357462e8aad839b44c9d35087",
+      "counts": {
+        "notes": 241,
+        "cards": 181,
+        "questions": 495,
+        "tasks": 321
+      },
+      "sample": {
+        "card": {
+          "front": "ℕ hangi sayı kümesidir?",
+          "back": "Doğal sayılar"
+        },
+        "question": {
+          "stem": "$x=-\\sqrt{81}+4$ sayısı aşağıdaki kümelerden hangilerinin elemanıdır?\nI. Doğal sayılar\nII. Tam sayılar\nIII. Rasyonel sayılar",
+          "choices": [
+            "Yalnız II",
+            "I ve II",
+            "II ve III",
+            "I ve III",
+            "I, II ve III"
+          ],
+          "solution": "x = −5 hem tam hem rasyonel sayıdır.",
+          "answer": 2
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "tyt-geometri",
+      "title": "TYT Geometri",
+      "subject": "Geometri",
+      "exam": "tyt",
+      "color": "#19BCA6",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "Açı ilişkileri, üçgenlerde benzerlik, alan ve hacim hesapları.",
+      "topics": [
+        "Doğruda ve üçgende açılar > Doğruda açılar",
+        "Doğruda ve üçgende açılar > Üçgende açı-kenar bağıntıları",
+        "Özel üçgenler > Dik üçgen ve Pisagor teoremi",
+        "Özel üçgenler > Öklid bağıntıları",
+        "Özel üçgenler > Özel açılı dik üçgenler",
+        "Özel üçgenler > İkizkenar ve eşkenar üçgen",
+        "Özel üçgenler > Dik üçgende trigonometrik oranlar ve birim çember",
+        "Üçgende yardımcı elemanlar > Açıortay",
+        "Üçgende yardımcı elemanlar > Kenarortay ve ağırlık merkezi",
+        "Üçgende yardımcı elemanlar > Kenar orta dikme, çevrel çember ve diklik merkezi",
+        "Eşlik, benzerlik ve alan > Eşlik ve benzerlik",
+        "Eşlik, benzerlik ve alan > Üçgende alan",
+        "Çokgenler ve dörtgenler > Çokgenlerde açı ve köşegen",
+        "Çokgenler ve dörtgenler > Dörtgen ve paralelkenar",
+        "Çokgenler ve dörtgenler > Dikdörtgen ve kare",
+        "Çokgenler ve dörtgenler > Eşkenar dörtgen ve deltoid",
+        "Çokgenler ve dörtgenler > Yamuk",
+        "Çokgenler ve dörtgenler > Kâğıt katlama ve yansıma",
+        "Çember ve daire > Çemberde açılar",
+        "Çember ve daire > Kiriş ve teğet",
+        "Çember ve daire > Dairede alan, yay ve dilim",
+        "Analitik geometri > Noktanın analitiği",
+        "Analitik geometri > Doğrunun analitiği",
+        "Katı cisimler > Dik prizmalar",
+        "Katı cisimler > Dikdörtgenler prizması ve küp",
+        "Katı cisimler > Dik piramit",
+        "Katı cisimler > Dik silindir ve koni",
+        "Katı cisimler > Küre"
+      ],
+      "featured": true,
+      "version": 38,
+      "file": "dosyalar/tyt-geometri/v38.balpy",
+      "sizeBytes": 337487,
+      "sha256": "ac57c23eb2b060004d203b3e96727618aa60ce38ff66eae4469b79d9e612bc21",
+      "counts": {
+        "notes": 90,
+        "cards": 88,
+        "questions": 237,
+        "tasks": 146
+      },
+      "sample": {
+        "card": {
+          "front": "Tümler iki açının toplamı",
+          "back": "90°"
+        },
+        "question": {
+          "stem": "Şekilde $AC$ ve $BD$ doğruları $O$ noktasında kesişiyor. Buna göre $m(\\widehat{BOC})$ kaç derecedir?\n\n:::diagram\nid: tytg_s_ters\ntitle: AC ve BD, O'da kesişir\naxes: false\npoint: A | -4 | 0\npoint: C | 4 | 0\npoint: B | -1.1 | 3.85\npoint: D | 1.1 | -3.85\npoint: O | 0 | 0\nsegment: A | C | solid | formula\nsegment: B | D | solid | formula\nangle: A | O | B | auto | 3x+11 | warning\nangle: C | O | D | auto | 5x−31 | warning\n:::",
+          "choices": [
+            "74",
+            "96",
+            "106",
+            "116",
+            "21"
+          ],
+          "solution": "180 − 74 = 106 derecedir.",
+          "answer": 2
+        }
+      },
+      "taskBased": true,
+      "webQuestion": {
+        "stem": "Bütünleri, tümlerinin 4 katından 12° küçük olan açı kaç derecedir?",
+        "choices": [
+          "34",
+          "44",
+          "52",
+          "64",
+          "56"
+        ],
+        "answer": 4,
+        "solution": "Açı 56 derecedir."
+      }
+    },
+    {
+      "id": "ayt-geometri",
+      "title": "AYT Geometri",
+      "subject": "Geometri",
+      "exam": "ayt",
+      "color": "#37B9D9",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "Üçgenler, çember, analitik geometri ve katı cisimler.",
+      "topics": [
+        "Üçgenler > Benzerlik ve alan oranı",
+        "Üçgenler > Dik üçgen ve izdüşüm",
+        "Üçgenler > Üçgenin merkezleri",
+        "Üçgenler > Sinüs, kosinüs teoremleri ve alan",
+        "Çokgenler ve dörtgenler > Düzgün çokgenler",
+        "Çokgenler ve dörtgenler > Dörtgenlerde köşegen ve alan",
+        "Çokgenler ve dörtgenler > Yamukta benzerlik ve alan",
+        "Çember ve daire > Çemberde açı ve yay",
+        "Çember ve daire > Çemberde kuvvet ve teğet",
+        "Çember ve daire > Daire dilimi ve kesişim alanı",
+        "Analitik geometri > Nokta, uzaklık ve oranlı bölme",
+        "Analitik geometri > Doğru denklemleri ve açılar",
+        "Analitik geometri > Noktanın doğruya uzaklığı ve alan",
+        "Analitik geometri > Çemberin denklemi",
+        "Analitik geometri > Doğru ile çemberin konumu",
+        "Dönüşüm geometrisi > Öteleme ve yansıma",
+        "Dönüşüm geometrisi > Dönme ve bileşke dönüşümler",
+        "Katı cisimler > Prizmada kesit ve açınım",
+        "Katı cisimler > Piramit ve kesik piramit",
+        "Katı cisimler > Silindir, koni ve küre"
+      ],
+      "featured": true,
+      "version": 31,
+      "file": "dosyalar/ayt-geometri/v31.balpy",
+      "sizeBytes": 287348,
+      "sha256": "cbeb955bcbd80c5a4aace95fa6198b6d09cc53cbec8c87e8c4e378f4bfa37c9d",
+      "counts": {
+        "notes": 91,
+        "cards": 57,
+        "questions": 221,
+        "tasks": 138
+      },
+      "sample": {
+        "card": {
+          "front": "Birer açısı eşit (ya da bütünler) iki üçgenin alanları oranı",
+          "back": "Bu açıyı saran kenarların çarpımlarının oranı"
+        },
+        "question": {
+          "stem": "$ABC$ üçgeninde $D\\in[AB]$, $E\\in[AC]$, $\\frac{\\lvert AD\\rvert}{\\lvert DB\\rvert}=\\frac23$ ve $\\frac{\\lvert AE\\rvert}{\\lvert EC\\rvert}=3$'tür. $\\text{Alan}(ABC)=100$ birimkare ise $DBCE$ dörtgeninin alanı kaçtır?",
+          "choices": [
+            "30",
+            "40",
+            "50",
+            "60",
+            "70"
+          ],
+          "solution": "Alan 70 birimkaredir.",
+          "answer": 4
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "tyt-fizik",
+      "title": "TYT Fizik",
+      "subject": "Fizik",
+      "exam": "tyt",
+      "color": "#7B8CFF",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "Hareket, kuvvet, enerji, elektrik, dalgalar ve optik.",
+      "topics": [
+        "Fizik bilimine giriş > Büyüklükler, birimler ve ölçme",
+        "Madde ve özellikleri > Kütle, hacim ve özkütle",
+        "Madde ve özellikleri > Dayanıklılık, yüzey gerilimi ve kılcallık",
+        "Hareket ve kuvvet > Referans, yol ve yer değiştirme",
+        "Hareket ve kuvvet > Hareket grafikleri ve ivme",
+        "Hareket ve kuvvet > Kuvvet ve Newton yasaları",
+        "Hareket ve kuvvet > Sürtünme kuvveti ve denge",
+        "Enerji > İş, güç ve verim",
+        "Enerji > Enerji dönüşümleri ve korunumu",
+        "Enerji > Enerji kaynakları ve enerji bütçesi",
+        "Isı ve sıcaklık > Isı, sıcaklık ve ısıl denge",
+        "Isı ve sıcaklık > Hâl değişimi ve ısı aktarımı",
+        "Isı ve sıcaklık > Genleşme ve büzülme",
+        "Isı ve sıcaklık > Isıl iletim, yalıtım ve hissedilen sıcaklık",
+        "Elektrik ve manyetizma > Elektrostatik ve elektriklenme",
+        "Elektrik ve manyetizma > Akım, gerilim ve direnç",
+        "Elektrik ve manyetizma > Seri ve paralel devreler",
+        "Elektrik ve manyetizma > Elektrik enerjisi, güç ve lambalar",
+        "Elektrik ve manyetizma > Mıknatıslar ve akımın manyetik etkisi",
+        "Basınç ve kaldırma kuvveti > Katı ve sıvı basıncı",
+        "Basınç ve kaldırma kuvveti > Gaz basıncı, Pascal ve Bernoulli ilkeleri",
+        "Basınç ve kaldırma kuvveti > Kaldırma kuvveti ve yüzme",
+        "Dalgalar > Yay dalgaları ve atmalar",
+        "Dalgalar > Su dalgaları",
+        "Dalgalar > Ses ve deprem dalgaları",
+        "Optik > Aydınlanma ve gölge",
+        "Optik > Düzlem aynalar",
+        "Optik > Küresel aynalar",
+        "Optik > Kırılma ve tam yansıma",
+        "Optik > İnce ve kalın kenarlı mercekler",
+        "Optik > Renk, filtre ve prizma"
+      ],
+      "featured": true,
+      "version": 43,
+      "file": "dosyalar/tyt-fizik/v43.balpy",
+      "sizeBytes": 445084,
+      "sha256": "044aab2985f60908a4992637c1a39d2c3dbe706ac94c258de432fd62e34a603e",
+      "counts": {
+        "notes": 130,
+        "cards": 184,
+        "questions": 284,
+        "tasks": 192
+      },
+      "sample": {
+        "card": {
+          "front": "Atom çekirdeğini ve radyoaktifliği inceleyen alt alan",
+          "back": "Nükleer fizik"
+        },
+        "question": {
+          "stem": "Bir araştırma ekibi, telefon işlemcilerinde kullanılan silisyum kristalinin iletkenliğinin yapısındaki katkı atomlarına bağlı değişimini inceliyor. Bu çalışma en çok hangi alt alana girer?",
+          "choices": [
+            "Nükleer fizik",
+            "Optik",
+            "Katıhâl fiziği",
+            "Termodinamik",
+            "Mekanik"
+          ],
+          "solution": "Katıhâl fiziğine girer.",
+          "answer": 2
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "tyt-kimya",
+      "title": "TYT Kimya",
+      "subject": "Kimya",
+      "exam": "tyt",
+      "color": "#48CDEA",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "Atomun yapısı, kimyasal bağlar, tepkimeler ve karışımlar.",
+      "topics": [
+        "Kimya bilimi > Simyadan kimyaya ve kimya disiplinleri",
+        "Kimya bilimi > Semboller, formüller ve kimyanın dili",
+        "Kimya bilimi > Laboratuvar araçları ve güvenlik işaretleri",
+        "Atom ve periyodik sistem > Atom modelleri ve atomun yapısı",
+        "Atom ve periyodik sistem > Periyodik sistemde yer bulma",
+        "Atom ve periyodik sistem > Periyodik özellikler",
+        "Kimyasal türler arası etkileşimler > İyonik ve metalik bağ",
+        "Kimyasal türler arası etkileşimler > Kovalent bağ ve molekül polarlığı",
+        "Kimyasal türler arası etkileşimler > Zayıf etkileşimler ve fiziksel-kimyasal değişim",
+        "Maddenin hâlleri > Katılar, gazlar ve plazma",
+        "Maddenin hâlleri > Sıvılar, buhar basıncı ve nem",
+        "Maddenin hâlleri > Hâl değişimi ve ısınma eğrileri",
+        "Doğa ve kimya > Su kaynakları, sertlik ve çevre kirliliği",
+        "Kimyanın temel kanunları ve hesaplamalar > Kütlenin korunumu ve oran kanunları",
+        "Kimyanın temel kanunları ve hesaplamalar > Mol kavramı ve tanecik sayısı",
+        "Kimyanın temel kanunları ve hesaplamalar > Tepkime türleri ve denkleştirme",
+        "Kimyanın temel kanunları ve hesaplamalar > Tepkime hesapları ve verim",
+        "Karışımlar > Karışım türleri ve çözünme",
+        "Karışımlar > Derişim, seyreltme ve ppm",
+        "Karışımlar > Çözünürlük ve kristallenme",
+        "Karışımlar > Karışımları ayırma teknikleri",
+        "Asitler, bazlar ve tuzlar > Asit ve bazların özellikleri, pH",
+        "Asitler, bazlar ve tuzlar > Oksitler ve metallerin asit-baz tepkimeleri",
+        "Asitler, bazlar ve tuzlar > Nötrleşme ve tuzlar",
+        "Kimya her yerde > Temizlik maddeleri ve polimerler",
+        "Kimya her yerde > Gıdalar, ilaçlar ve kozmetikler"
+      ],
+      "featured": true,
+      "version": 37,
+      "file": "dosyalar/tyt-kimya/v37.balpy",
+      "sizeBytes": 457876,
+      "sha256": "b20c148a64225c8f9454222970bc8685641b63cc4a6903a2f0cd7bd1bb795100",
+      "counts": {
+        "notes": 187,
+        "cards": 177,
+        "questions": 291,
+        "tasks": 239
+      },
+      "sample": {
+        "card": {
+          "front": "Simyanın bilim sayılmamasının nedeni",
+          "back": "Sistematik deney ve sınanabilir kuramın olmaması"
+        },
+        "question": {
+          "stem": "Araştırmacı kristalleşmenin hangi koşulda daha hızlı başladığını anlamak için sıcaklığı değiştirip diğer koşulları sabit tutuyor, süreleri kaydediyor. Bu çalışmayı simyadan ayıran nedir?",
+          "choices": [
+            "Kristal maddenin elde edilmesi",
+            "Cam kapların kullanılmış olması",
+            "Ölçümlü, kontrollü deney",
+            "Deneyin laboratuvarda yapılması",
+            "Sonucun gizli tutulması"
+          ],
+          "solution": "C.",
+          "answer": 2
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "tyt-biyoloji",
+      "title": "TYT Biyoloji",
+      "subject": "Biyoloji",
+      "exam": "tyt",
+      "color": "#C2E35A",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "Hücre, canlıların sınıflandırılması, kalıtım ve ekosistem.",
+      "topics": [
+        "Yaşam bilimi biyoloji > Canlıların ortak özellikleri",
+        "Yaşam bilimi biyoloji > Bilimsel yöntem ve deney yorumlama",
+        "Canlıların temel bileşenleri > Su, mineraller ve pH",
+        "Canlıların temel bileşenleri > Karbonhidratlar ve lipitler",
+        "Canlıların temel bileşenleri > Proteinler ve vitaminler",
+        "Canlıların temel bileşenleri > Enzimler ve tepkime hızı",
+        "Canlıların temel bileşenleri > Nükleik asitler ve ATP",
+        "Hücre > Hücre teorisi ve hücre tipleri",
+        "Hücre > Organeller ve hücre içi iş bölümü",
+        "Hücre > Hücre zarı ve madde taşınması",
+        "Hücre > Ozmoz ve hücrede su dengesi",
+        "Canlılar dünyası > Sınıflandırma ve ikili adlandırma",
+        "Canlılar dünyası > Bakteriler, arkeler, protistler ve mantarlar",
+        "Canlılar dünyası > Bitkiler ve hayvanlar",
+        "Canlılar dünyası > Virüsler",
+        "Hücre bölünmeleri ve üreme > Hücre döngüsü ve mitoz",
+        "Hücre bölünmeleri ve üreme > Eşeysiz üreme",
+        "Hücre bölünmeleri ve üreme > Mayoz ve eşeyli üreme",
+        "Kalıtım ve biyolojik çeşitlilik > Mendel ilkeleri ve kontrol çaprazlaması",
+        "Kalıtım ve biyolojik çeşitlilik > Bağımsız ve bağlı genler",
+        "Kalıtım ve biyolojik çeşitlilik > Baskınlık çeşitleri ve kan grupları",
+        "Kalıtım ve biyolojik çeşitlilik > Eşeye bağlı kalıtım ve soy ağacı",
+        "Kalıtım ve biyolojik çeşitlilik > Varyasyon ve adaptasyon",
+        "Ekosistem ve çevre sorunları > Ekosistemin bileşenleri",
+        "Ekosistem ve çevre sorunları > Besin ağları ve enerji akışı",
+        "Ekosistem ve çevre sorunları > Su, karbon ve azot döngüleri",
+        "Ekosistem ve çevre sorunları > Çevre sorunları ve sürdürülebilirlik",
+        "Ekosistem ve çevre sorunları > Doğal kaynaklar ve biyoçeşitliliği koruma"
+      ],
+      "featured": true,
+      "version": 38,
+      "file": "dosyalar/tyt-biyoloji/v38.balpy",
+      "sizeBytes": 534645,
+      "sha256": "99dfdeea9eae6b7d71f65eb073c09c357feebe4240a2a60859d4318272f29660",
+      "counts": {
+        "notes": 237,
+        "cards": 208,
+        "questions": 350,
+        "tasks": 293
+      },
+      "sample": {
+        "card": {
+          "front": "Her hücrede bulunanlar",
+          "back": "Zar, sitoplazma, ribozom, DNA, RNA"
+        },
+        "question": {
+          "stem": "Bölünebilen tek hücreli canlıda zar, sitoplazma, DNA, RNA, ribozom var; DNA sitoplazmada, zarlı organel yok. Canlı için ne söylenir?",
+          "choices": [
+            "Ökaryottur",
+            "Canlı sayılmaz",
+            "Prokaryottur",
+            "Çok hücrelidir",
+            "Virüstür"
+          ],
+          "solution": "Prokaryottur.",
+          "answer": 2
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "ayt-fizik",
+      "title": "AYT Fizik",
+      "subject": "Fizik",
+      "exam": "ayt",
+      "color": "#7B8CFF",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "Kuvvet ve hareketten elektromanyetizma ve modern fiziğe uzanan temel ilkeler.",
+      "topics": [
+        "Kuvvet ve hareket > Vektörler",
+        "Kuvvet ve hareket > Bağıl hareket",
+        "Kuvvet ve hareket > Newton yasaları ve bağlı cisimler",
+        "Kuvvet ve hareket > Bir boyutta sabit ivmeli hareket",
+        "Kuvvet ve hareket > Yatay ve eğik atış",
+        "Enerji, momentum ve denge > İş ve mekanik enerji",
+        "Enerji, momentum ve denge > İtme ve çizgisel momentum",
+        "Enerji, momentum ve denge > Tork, denge ve kütle merkezi",
+        "Enerji, momentum ve denge > Basit makineler",
+        "Elektrik > Elektriksel kuvvet ve alan",
+        "Elektrik > Elektriksel potansiyel ve enerji",
+        "Elektrik > Düzgün elektrik alan ve sığa",
+        "Manyetizma > Manyetik alan ve kuvvet",
+        "Manyetizma > Manyetik akı ve indüksiyon",
+        "Manyetizma > Alternatif akım ve transformatörler",
+        "Çembersel hareket > Düzgün çembersel hareket",
+        "Çembersel hareket > Dönme enerjisi ve açısal momentum",
+        "Çembersel hareket > Kütle çekimi ve Kepler yasaları",
+        "Harmonik hareket ve dalga mekaniği > Basit harmonik hareket",
+        "Harmonik hareket ve dalga mekaniği > Kırınım ve girişim",
+        "Harmonik hareket ve dalga mekaniği > Doppler olayı",
+        "Harmonik hareket ve dalga mekaniği > Elektromanyetik dalgalar",
+        "Atom fiziği ve radyoaktivite > Atom modelleri ve spektrum",
+        "Atom fiziği ve radyoaktivite > Evrenin oluşumu ve temel parçacıklar",
+        "Atom fiziği ve radyoaktivite > Radyoaktivite ve yarı ömür",
+        "Modern fizik > Özel görelilik",
+        "Modern fizik > Siyah cisim ışıması ve kuantum",
+        "Modern fizik > Fotoelektrik olay",
+        "Modern fizik > Compton saçılması ve madde dalgaları",
+        "Modern fizik > Modern fiziğin teknolojideki uygulamaları"
+      ],
+      "featured": true,
+      "version": 40,
+      "file": "dosyalar/ayt-fizik/v40.balpy",
+      "sizeBytes": 484356,
+      "sha256": "580b5de8be4e504a1cc30cd9d6a4d1b9d8d40af809da143bf5fa3c51d1168f2a",
+      "counts": {
+        "notes": 192,
+        "cards": 184,
+        "questions": 312,
+        "tasks": 252
+      },
+      "sample": {
+        "card": {
+          "front": "Açı 120° olan eşit iki kuvvetin bileşkesi",
+          "back": "F (kuvvetlerden birine eşit)"
+        },
+        "question": {
+          "stem": "Büyüklükleri 9 N ve 4 N olan iki kuvvetin yönleri serbest. Hangi üçüncü kuvvet **dengeyi sağlayamaz**?",
+          "choices": [
+            "5 N",
+            "3 N",
+            "9 N",
+            "13 N",
+            "7 N"
+          ],
+          "solution": "3 N.",
+          "answer": 1
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "ayt-kimya",
+      "title": "AYT Kimya",
+      "subject": "Kimya",
+      "exam": "ayt",
+      "color": "#48CDEA",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "Atom teorisi, kimyasal denge, elektrokimya ve organik bileşikler.",
+      "topics": [
+        "Modern atom teorisi > Kuantum sayıları ve orbitaller",
+        "Modern atom teorisi > Elektron dizilimi ve iyonlar",
+        "Modern atom teorisi > Periyodik özellikler ve bloklar",
+        "Gazlar > Gaz yasaları ve ideal gaz",
+        "Gazlar > Gaz karışımları ve kinetik teori",
+        "Gazlar > Gerçek gazlar ve faz diyagramları",
+        "Sıvı çözeltiler > Çözünme ve derişim birimleri",
+        "Sıvı çözeltiler > Koligatif özellikler",
+        "Sıvı çözeltiler > Çözünürlük ve etkileyen faktörler",
+        "Tepkimelerde enerji ve hız > Tepkime entalpisi ve bağ enerjisi",
+        "Tepkimelerde enerji ve hız > Hess yasası",
+        "Tepkimelerde enerji ve hız > Tepkime hızı ve mekanizma",
+        "Kimyasal denge > Dinamik denge ve denge sabiti",
+        "Kimyasal denge > Dengeye etki eden faktörler",
+        "Sulu çözelti dengeleri > Asit, baz ve pH",
+        "Sulu çözelti dengeleri > Zayıf asit-bazlar, hidroliz ve tamponlar",
+        "Sulu çözelti dengeleri > Nötrleşme ve titrasyon",
+        "Sulu çözelti dengeleri > Çözünürlük dengesi",
+        "Kimya ve elektrik > Yükseltgenme basamakları ve redoks",
+        "Kimya ve elektrik > Elektrokimyasal hücreler",
+        "Kimya ve elektrik > Elektroliz ve korozyon",
+        "Kimya ve elektrik > Pil ömrü ve lityum iyon pilleri",
+        "Karbon kimyasına giriş > Karbon allotropları ve formül bulma",
+        "Karbon kimyasına giriş > Lewis yapıları ve hibritleşme",
+        "Organik bileşikler > Alkanlar ve yapı izomerliği",
+        "Organik bileşikler > Alkenler, alkinler ve katılma",
+        "Organik bileşikler > Aromatik bileşikler ve işlevsel gruplar",
+        "Organik bileşikler > Alkoller ve eterler",
+        "Organik bileşikler > Aldehitler ve ketonlar",
+        "Organik bileşikler > Karboksilik asitler ve esterler",
+        "Enerji kaynakları ve bilimsel gelişmeler > Enerji kaynakları ve nanoteknoloji"
+      ],
+      "featured": true,
+      "version": 42,
+      "file": "dosyalar/ayt-kimya/v42.balpy",
+      "sizeBytes": 470020,
+      "sha256": "0fd9da17fde985c3dfbb3ba82a77413bf6b478d66f1a69a3ea9179f6e9d13f7e",
+      "counts": {
+        "notes": 190,
+        "cards": 150,
+        "questions": 314,
+        "tasks": 252
+      },
+      "sample": {
+        "card": {
+          "front": "Heisenberg belirsizlik ilkesi",
+          "back": "Konum ve momentum birlikte kesin bilinemez"
+        },
+        "question": {
+          "stem": "Bir model elektronun her anda kesin konumunu ve momentumunu birlikte verdiğini savunuyor. Bununla çelişen?",
+          "choices": [
+            "Enerji kuantlaşması",
+            "Belirsizlik ilkesi",
+            "Elektron yükü",
+            "Çekirdeğin pozitifliği",
+            "Kütlenin korunumu"
+          ],
+          "solution": "Belirsizlik ilkesi.",
+          "answer": 1
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "ayt-biyoloji",
+      "title": "AYT Biyoloji",
+      "subject": "Biyoloji",
+      "exam": "ayt",
+      "color": "#C2E35A",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "İnsan vücudundaki sistemler, genetik, enerji dönüşümleri ve bitki biyolojisi.",
+      "topics": [
+        "Sinir, endokrin ve duyu sistemleri > Nöron ve impuls iletimi",
+        "Sinir, endokrin ve duyu sistemleri > Merkezî ve çevresel sinir sistemi",
+        "Sinir, endokrin ve duyu sistemleri > Endokrin sistem ve geri bildirim",
+        "Sinir, endokrin ve duyu sistemleri > Duyu organları",
+        "Sinir, endokrin ve duyu sistemleri > Sinir sistemi ve duyu organlarının sağlığı",
+        "Destek ve hareket sistemi > Kemik, kıkırdak ve eklemler",
+        "Destek ve hareket sistemi > Kas tipleri ve kas kasılması",
+        "Sindirim, dolaşım ve bağışıklık > Sindirim ve emilim",
+        "Sindirim, dolaşım ve bağışıklık > Kalp ve dolaşım yolları",
+        "Sindirim, dolaşım ve bağışıklık > Kan, damarlar ve lenf",
+        "Sindirim, dolaşım ve bağışıklık > Bağışıklık ve savunma mekanizmaları",
+        "Solunum ve boşaltım > Solunum sistemi ve gaz taşınması",
+        "Solunum ve boşaltım > Üriner sistem ve osmoregülasyon",
+        "Üreme ve gelişme > Üreme sistemi ve hormonlar",
+        "Üreme ve gelişme > Döllenme ve embriyonik gelişim",
+        "Komünite ve popülasyon ekolojisi > Komünite ve türler arası ilişkiler",
+        "Komünite ve popülasyon ekolojisi > Popülasyon dinamiği",
+        "Genden proteine > DNA yapısı ve eşlenmesi",
+        "Genden proteine > RNA, genetik kod ve protein sentezi",
+        "Genden proteine > Gen ifadesi ve biyoteknoloji",
+        "Canlılarda enerji dönüşümleri > ATP ve fosforilasyon",
+        "Canlılarda enerji dönüşümleri > Fotosentezin ışığa bağlı tepkimeleri",
+        "Canlılarda enerji dönüşümleri > Calvin döngüsü ve fotosentez hızı",
+        "Canlılarda enerji dönüşümleri > Kemosentez ve beslenme tipleri",
+        "Canlılarda enerji dönüşümleri > Oksijenli hücresel solunum",
+        "Canlılarda enerji dönüşümleri > Fermantasyon ve oksijensiz solunum",
+        "Bitki biyolojisi > Bitkisel dokular ve organlar",
+        "Bitki biyolojisi > Su ve mineral taşınması",
+        "Bitki biyolojisi > Floem taşınması ve stoma hareketi",
+        "Bitki biyolojisi > Bitki hormonları ve hareketler",
+        "Bitki biyolojisi > Çiçekli bitkilerde üreme",
+        "Bitki biyolojisi > Tohum, çimlenme ve gelişme",
+        "Canlılar ve çevre > Adaptasyon, seçilim ve genetik çeşitlilik"
+      ],
+      "featured": true,
+      "version": 43,
+      "file": "dosyalar/ayt-biyoloji/v43.balpy",
+      "sizeBytes": 772721,
+      "sha256": "611f4bfefa5bc38007c3ecefcc6237aaff4a9c9f650cae3ef20fb226ed6c3ff7",
+      "counts": {
+        "notes": 342,
+        "cards": 333,
+        "questions": 474,
+        "tasks": 408
+      },
+      "sample": {
+        "card": {
+          "front": "Impulsun yönü (nöron içinde)",
+          "back": "Dendrit → gövde → akson"
+        },
+        "question": {
+          "stem": "Reseptörden aldığı bilgiyi omuriliğe taşıyan nöron?",
+          "choices": [
+            "Motor nöron",
+            "Duyu nöronu",
+            "Ara nöron",
+            "Glia hücresi",
+            "Kas hücresi"
+          ],
+          "solution": "Duyu nöronu.",
+          "answer": 1
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "tyt-turkce",
+      "title": "TYT Türkçe",
+      "subject": "Türkçe",
+      "exam": "tyt",
+      "color": "#F0AD72",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "Sözcük ve cümlede anlam, paragraf, dil bilgisi ve yazım kuralları.",
+      "topics": [
+        "Sözcükte anlam > Gerçek, yan, mecaz ve terim anlam",
+        "Sözcükte anlam > Sözcükler arası anlam ilişkileri",
+        "Sözcükte anlam > Söz öbekleri, deyimler ve atasözleri",
+        "Cümlede anlam > Cümleden çıkarım ve yargı türleri",
+        "Cümlede anlam > Neden, amaç ve koşul ilişkileri",
+        "Cümlede anlam > Cümle yorumlama ve birleştirme",
+        "Paragraf > Konu ve başlık",
+        "Paragraf > Ana düşünce",
+        "Paragraf > Yardımcı düşünce",
+        "Paragraf > Paragrafın yapısı ve cümle sıralama",
+        "Paragraf > Akışı bozan cümle ve paragraf bölme",
+        "Paragraf > Paragraf tamamlama",
+        "Paragraf > Görsel, tablo ve grafik yorumlama",
+        "Anlatım teknikleri > Anlatım biçimleri",
+        "Anlatım teknikleri > Düşünceyi geliştirme yolları",
+        "Anlatım teknikleri > Metin karşılaştırma ve anlatıcı",
+        "İletişim ve dilin kullanımı > İletişimin ögeleri ve dil çeşitleri",
+        "Ses bilgisi ve yazım kuralları > Ünlü ve ünsüz değişimleri",
+        "Ses bilgisi ve yazım kuralları > De, ki ve mi’nin yazımı",
+        "Ses bilgisi ve yazım kuralları > Birleşik sözcüklerin yazımı",
+        "Ses bilgisi ve yazım kuralları > Büyük harfler, sayılar ve kısaltmalar",
+        "Noktalama işaretleri > Virgül ve noktalı virgül",
+        "Noktalama işaretleri > Nokta, iki nokta, alıntı ve kesme",
+        "Sözcük yapısı ve türleri > Kök, gövde ve ekler",
+        "Sözcük yapısı ve türleri > İsim ve isim tamlamaları",
+        "Sözcük yapısı ve türleri > Sıfat ve sıfat tamlamaları",
+        "Sözcük yapısı ve türleri > Zamirler",
+        "Sözcük yapısı ve türleri > Zarflar",
+        "Sözcük yapısı ve türleri > Edat, bağlaç ve ünlem",
+        "Fiiller > Kip, kişi ve ek fiil",
+        "Fiiller > Fiillerde yapı",
+        "Fiiller > Fiilimsiler",
+        "Fiiller > Fiilde çatı",
+        "Cümle bilgisi > Cümlenin ögeleri",
+        "Cümle bilgisi > Cümle türleri",
+        "Anlatım bozuklukları > Anlama dayalı bozukluklar",
+        "Anlatım bozuklukları > Yapıya dayalı bozukluklar"
+      ],
+      "featured": false,
+      "version": 47,
+      "file": "dosyalar/tyt-turkce/v47.balpy",
+      "sizeBytes": 763624,
+      "sha256": "fe3e47d1c1695193a56daa09ddd6e1420ad0261256d6cbf39998fcc7d4fed428",
+      "counts": {
+        "notes": 261,
+        "cards": 174,
+        "questions": 409,
+        "tasks": 335
+      },
+      "sample": {
+        "card": {
+          "front": "Yan anlamın temel anlamla bağı",
+          "back": "Biçim veya işlev benzerliği"
+        },
+        "question": {
+          "stem": "‘Yazar bu yazısında eskinin hesabını kapatıyor.’ cümlesinde ‘kapatmak’ hangi anlamdadır?",
+          "choices": [
+            "Örtmek",
+            "Kilit vurmak",
+            "Borç almak",
+            "Bir dönemi sona erdirmek",
+            "Gizlice okumak"
+          ],
+          "solution": "Kapatmak, geçmişle ilgili bir süreci bitirmektir.",
+          "answer": 3
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "tyt-tarih",
+      "title": "TYT Tarih",
+      "subject": "Tarih",
+      "exam": "tyt",
+      "color": "#DCA967",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "İlk uygarlıklardan Cumhuriyet’e tarihî olaylar ve aralarındaki ilişkiler.",
+      "topics": [
+        "Tarih bilimi ve İlk Çağ > Tarih bilimi, kaynaklar ve takvim",
+        "Tarih bilimi ve İlk Çağ > İnsanlığın ilk dönemleri ve İlk Çağ uygarlıkları",
+        "Orta Çağ ve Türk dünyası > Orta Çağ’da dünya",
+        "Orta Çağ ve Türk dünyası > Orta Çağ’da ticaret, üretim ve salgınlar",
+        "Orta Çağ ve Türk dünyası > İlk ve Orta Çağlarda Türk dünyası",
+        "İslam ve Türk-İslam tarihi > İslam medeniyetinin doğuşu",
+        "İslam ve Türk-İslam tarihi > Türklerin İslamiyet’i kabulü ve ilk Türk-İslam devletleri",
+        "İslam ve Türk-İslam tarihi > Selçuklu Türkiyesi’nde yerleşme ve devletleşme",
+        "Osmanlı kuruluş ve klasik çağ > Kuruluş ve genişleme (1302–1453)",
+        "Osmanlı kuruluş ve klasik çağ > Savaşçılardan düzenli orduya",
+        "Osmanlı kuruluş ve klasik çağ > Beylikten devlete Osmanlı medeniyeti",
+        "Osmanlı kuruluş ve klasik çağ > Dünya gücü Osmanlı (1453–1595)",
+        "Osmanlı kuruluş ve klasik çağ > Sultan ve merkez teşkilatı",
+        "Osmanlı kuruluş ve klasik çağ > Klasik çağda toplum düzeni ve ekonomi",
+        "Değişim çağında Osmanlı > Değişen dünya dengeleri (1595–1774)",
+        "Değişim çağında Osmanlı > Avrupa’da değişim ve Osmanlı ıslahatları",
+        "Değişim çağında Osmanlı > Uluslararası ilişkilerde denge stratejisi (1774–1914)",
+        "Değişim çağında Osmanlı > Devrimler çağında devlet-toplum ilişkileri",
+        "Değişim çağında Osmanlı > Sermaye ve emek",
+        "Değişim çağında Osmanlı > XIX ve XX. yüzyıllarda gündelik hayat",
+        "XX. yüzyıl başında Osmanlı > Mustafa Kemal, Trablusgarp ve Balkan Savaşları",
+        "XX. yüzyıl başında Osmanlı > I. Dünya Savaşı ve Osmanlı cepheleri",
+        "Millî Mücadele > Mondros, işgaller ve cemiyetler",
+        "Millî Mücadele > Genelgeler ve kongreler",
+        "Millî Mücadele > Misak-ı Millî ve Birinci TBMM",
+        "Millî Mücadele > Millî Mücadele’de cepheler",
+        "Millî Mücadele > Mudanya ve Lozan",
+        "Atatürk inkılapları ve ilkeleri > Siyasi inkılaplar ve demokratikleşme",
+        "Atatürk inkılapları ve ilkeleri > Hukuk, eğitim ve toplum alanında inkılaplar",
+        "Atatürk inkılapları ve ilkeleri > Ekonomik bağımsızlık ve dış politika",
+        "Atatürk inkılapları ve ilkeleri > Atatürk ilkeleri"
+      ],
+      "featured": false,
+      "version": 39,
+      "file": "dosyalar/tyt-tarih/v39.balpy",
+      "sizeBytes": 669559,
+      "sha256": "a515b5265f0cedefeeb31216754d3033320ea8dd575a26472ad433d1290f4c84",
+      "counts": {
+        "notes": 206,
+        "cards": 265,
+        "questions": 330,
+        "tasks": 268
+      },
+      "sample": {
+        "card": {
+          "front": "Anakronizm",
+          "back": "Kavram ya da değeri yanlış döneme taşıma"
+        },
+        "question": {
+          "stem": "Bir araştırmacı aynı vergi değişikliği için iki farklı yıl verildiğini görüyor. İlk adım olarak hangisi tarihsel yönteme uygundur?",
+          "choices": [
+            "En yeni tarihli yayının verdiği yılı başka bir denetim yapmadan doğru kabul etmek",
+            "Günümüze daha yakın olan yılı, kayıtlar daha taze olduğu için doğrudan tercih etmek",
+            "İki tarihin kaynağını ve kullanılan takvimi karşılaştırmak",
+            "İki yılın aritmetik ortalamasını alıp kaynaklarda bulunmayan tek bir yıl yazmak",
+            "İki kayıt birbiriyle çeliştiği için ikisinin verdiği tarihi de araştırmadan çıkarmak"
+          ],
+          "solution": "Yorum ancak tarihler aynı olay ve zaman sistemi bakımından sınandıktan sonra yapılır.",
+          "answer": 2
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "tyt-cografya",
+      "title": "TYT Coğrafya",
+      "subject": "Coğrafya",
+      "exam": "tyt",
+      "color": "#54B8AB",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "Harita bilgisi, iklim, yer şekilleri, nüfus ve çevre.",
+      "topics": [
+        "Doğa ve insan > Coğrafya, insan ve doğa etkileşimi",
+        "Dünya’nın şekli ve hareketleri > Dünya’nın şekli ve günlük hareketi",
+        "Dünya’nın şekli ve hareketleri > Yıllık hareket ve mevsimler",
+        "Coğrafi konum ve harita > Koordinat sistemi ve yerel saat",
+        "Coğrafi konum ve harita > Göreceli konum ve Türkiye’nin konumu",
+        "Coğrafi konum ve harita > Harita bilgisi ve ölçek",
+        "Coğrafi konum ve harita > İzohips ve profil",
+        "Coğrafi konum ve harita > Haritaya veri aktarımı, CBS ve uzaktan algılama",
+        "Atmosfer ve iklim > Atmosfer ve sıcaklık",
+        "Atmosfer ve iklim > Basınç ve rüzgârlar",
+        "Atmosfer ve iklim > Nem ve yağış",
+        "Atmosfer ve iklim > Dünya iklimleri",
+        "Atmosfer ve iklim > Türkiye’nin iklimi",
+        "Yer şekilleri > Tektonik oluşum, jeolojik zamanlar ve kayaçlar",
+        "Yer şekilleri > İç kuvvetler",
+        "Yer şekilleri > Dış kuvvetler: akarsular ve karst",
+        "Yer şekilleri > Dış kuvvetler: rüzgâr, buzul ve kıyılar",
+        "Yer şekilleri > Türkiye’nin yer şekilleri",
+        "Su, toprak ve bitki > Su kaynakları ve akarsu rejimleri",
+        "Su, toprak ve bitki > Topraklar",
+        "Su, toprak ve bitki > Türkiye’de su ve toprak varlığının kullanımı",
+        "Su, toprak ve bitki > Bitki örtüsü",
+        "Nüfus, göç ve yerleşme > Nüfusun dağılışı ve yoğunluğu",
+        "Nüfus, göç ve yerleşme > Nüfus değişimi ve yaş piramitleri",
+        "Nüfus, göç ve yerleşme > Göçlerin neden ve sonuçları",
+        "Nüfus, göç ve yerleşme > Yerleşme biçimleri ve işlevleri",
+        "Nüfus, göç ve yerleşme > Türkiye’de nüfus ve yerleşme",
+        "Ekonomik faaliyetler ve bölgeler > Ekonomik faaliyetler",
+        "Ekonomik faaliyetler ve bölgeler > Ulaşım hatları ve su yolları",
+        "Ekonomik faaliyetler ve bölgeler > Bölge türleri ve sınırları",
+        "Çevre ve toplum > Doğal afetler ve risk",
+        "Çevre ve toplum > Sürdürülebilir kaynak kullanımı"
+      ],
+      "featured": false,
+      "version": 41,
+      "file": "dosyalar/tyt-cografya/v41.balpy",
+      "sizeBytes": 707865,
+      "sha256": "fae2fc866d964daaea8e954ebd2acdeac82acaf5497637019c777a414b65e1b5",
+      "counts": {
+        "notes": 215,
+        "cards": 180,
+        "questions": 343,
+        "tasks": 279
+      },
+      "sample": {
+        "card": {
+          "front": "Dağılış / Nedensellik / İlgi ilkesi",
+          "back": "Nerede / neden / neyle bağlantılı"
+        },
+        "question": {
+          "stem": "Bir inceleme raporunda önce “Yerleşmelerin çoğu akarsu vadisinde bulunuyor” deniyor. Sonra vadideki eğimin düşük olmasının yapılaşmayı kolaylaştırdığı açıklanıyor. İki ifade hangi sırayla ilkeleri örnekler?",
+          "choices": [
+            "Nedensellik, dağılış",
+            "Bağlantı, ölçek",
+            "Dağılış, nedensellik",
+            "Ölçek, dağılış",
+            "Nedensellik, nedensellik"
+          ],
+          "solution": "Sıralama dağılış ve nedenselliktir.",
+          "answer": 2
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "tyt-felsefe",
+      "title": "TYT Felsefe",
+      "subject": "Felsefe",
+      "exam": "tyt",
+      "color": "#AE92DC",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "Felsefenin temel soruları, farklı görüşler ve akıl yürütme biçimleri.",
+      "topics": [
+        "Felsefeyi tanıma > Felsefenin soruları ve işlevleri",
+        "Felsefeyi tanıma > Felsefi düşüncenin nitelikleri",
+        "Felsefe ile düşünme > Kavram, önerme, dil ve düşünce",
+        "Felsefe ile düşünme > Akıl yürütme türleri",
+        "Felsefe ile düşünme > Argüman, geçerlilik ve safsatalar",
+        "Varlık ve bilgi felsefesi > Varlığın gerçekliği ve mahiyeti",
+        "Varlık ve bilgi felsefesi > Bilginin imkânı ve kaynakları",
+        "Varlık ve bilgi felsefesi > Doğruluk ölçütleri",
+        "Bilim felsefesi > Bilimsel yöntem ve yanlışlanabilirlik",
+        "Bilim felsefesi > Paradigma ve bilimsel değişim",
+        "Ahlak ve din felsefesi > Ahlaki yargı ve etik görüşler",
+        "Ahlak ve din felsefesi > Özgürlük ve sorumluluk",
+        "Ahlak ve din felsefesi > Din felsefesi",
+        "Siyaset ve sanat felsefesi > İktidar, meşruiyet ve toplum sözleşmesi",
+        "Siyaset ve sanat felsefesi > Adalet ve ideal toplum",
+        "Siyaset ve sanat felsefesi > Estetik ve sanat felsefesi",
+        "İlk Çağ ve Orta Çağ felsefesi > Felsefenin doğuşu, arkhe ve değişim",
+        "İlk Çağ ve Orta Çağ felsefesi > Sofistler ve Sokrates",
+        "İlk Çağ ve Orta Çağ felsefesi > Platon ve Aristoteles",
+        "İlk Çağ ve Orta Çağ felsefesi > Helenistik dönem ve Hristiyan felsefesi",
+        "İlk Çağ ve Orta Çağ felsefesi > İslam felsefesi ve çeviri hareketleri",
+        "Yeni Çağ ve çağdaş felsefe > Rönesans ve bilimsel devrim",
+        "Yeni Çağ ve çağdaş felsefe > 17. yüzyılda yöntem ve bilgi",
+        "Yeni Çağ ve çağdaş felsefe > Aydınlanma ve Kant",
+        "Yeni Çağ ve çağdaş felsefe > 19. yüzyılda diyalektik ve pozitivizm",
+        "Yeni Çağ ve çağdaş felsefe > 20. yüzyıl felsefesi",
+        "Yeni Çağ ve çağdaş felsefe > Türkiye’de felsefi düşünce",
+        "Felsefi metin ve uygulama > Felsefi metin okuma ve yazma",
+        "Felsefi metin ve uygulama > Felsefi deneme ve tartışma",
+        "Felsefi metin ve uygulama > Din Kültürü muafiyeti için ek felsefe"
+      ],
+      "featured": false,
+      "version": 38,
+      "file": "dosyalar/tyt-felsefe/v38.balpy",
+      "sizeBytes": 533255,
+      "sha256": "f1844e51511b898261ac1bc4d8cd2f4a3be1b22fd1420d9ab0ec6e4e8535b445",
+      "counts": {
+        "notes": 167,
+        "cards": 138,
+        "questions": 287,
+        "tasks": 227
+      },
+      "sample": {
+        "card": {
+          "front": "Philosophia",
+          "back": "Bilgelik sevgisi"
+        },
+        "question": {
+          "stem": "Bir öğrenci herkesin özgür olduğunu öne sürüyor. Diğeri özgürlükten ne anlaşıldığını ve hangi gerekçenin bu görüşü desteklediğini soruyor. İkinci davranışın felsefi yönü hangisidir?",
+          "choices": [
+            "Görüşün yaygınlığına bakıp doğru sayması",
+            "Tartışmayı yalnız kişinin unvanına göre sonuçlandırması",
+            "Özgürlüğü cetvelle ölçmeye çalışması",
+            "Kavramı açıklığa kavuşturup önermenin gerekçesini sınaması",
+            "Her itirazı kavramdan bağımsız olarak reddetmesi"
+          ],
+          "solution": "Kavram ve gerekçe incelemesi felsefi düşünmenin parçalarıdır.",
+          "answer": 3
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "tyt-din-kulturu",
+      "title": "TYT Din Kültürü ve Ahlak Bilgisi",
+      "subject": "Din Kültürü ve Ahlak Bilgisi",
+      "exam": "tyt",
+      "color": "#6ABDA1",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "İnanç, ibadet, ahlak, İslam kültürü ve dünya dinleri.",
+      "topics": [
+        "İslam inancı > Bilgi ve inanç",
+        "İslam inancı > İsrâ 36 ve Mülk 23’te bilgi sorumluluğu",
+        "İslam inancı > Din ve İslam, fıtrat ve tevhid",
+        "İslam inancı > Allah’ın isimleri, sıfatları ve insanla ilişkisi",
+        "İslam inancı > Rûm 18–27’de yaratılış ve Allah’ın birliği",
+        "İslam inancı > Melek, kitap ve peygamberlere iman",
+        "İslam inancı > Kader, kaza, irade ve tevekkül",
+        "İslam inancı > Dünya ve ahiret",
+        "İbadetler > İbadet ve mükellefiyet hükümleri",
+        "İbadetler > Temizlik, namaz ve oruç",
+        "İbadetler > Zekât, sadaka, hac ve kurban",
+        "Hz. Muhammed ve Kur’an > Hz. Muhammed’in hayatı: Mekke ve Medine",
+        "Hz. Muhammed ve Kur’an > Hz. Muhammed ve gençlik",
+        "Hz. Muhammed ve Kur’an > Peygamberlik görevleri ve sünnet",
+        "Hz. Muhammed ve Kur’an > Kur’an’ın yapısı, ana konuları ve yorumu",
+        "Hz. Muhammed ve Kur’an > Kur’an’da bazı kavramlar",
+        "Ahlak ve toplum > Gençlik, değerler ve ahlaki tutumlar",
+        "Ahlak ve toplum > Ahlakın amacı, terbiye ve ölçülülük",
+        "Ahlak ve toplum > Olumsuz tutumlar ve Hucurât 11–12",
+        "Ahlak ve toplum > Din ve sosyal hayat",
+        "Ahlak ve toplum > Ekonomik hayat ve emek ahlakı",
+        "Ahlak ve toplum > Gıda, sağlık ve bağımlılıkta etik ilkeler",
+        "İslam düşüncesinde yorumlar > İnançla ilgili yaklaşımlar",
+        "İslam düşüncesinde yorumlar > İtikadi ve fıkhi yorumlar",
+        "İslam düşüncesinde yorumlar > Tasavvufi yorumlar ve kavramlar",
+        "İslam düşüncesinde yorumlar > Alevilik ve Bektaşilik",
+        "İslam düşüncesinde yorumlar > Güncel dinî meselelerde yöntem",
+        "İslam medeniyeti > İslam ve bilim",
+        "İslam medeniyeti > İslam medeniyetinin coğrafyası, kültürü ve sanatı",
+        "İslam medeniyeti > Anadolu’da İslam ve örnek şahsiyetler",
+        "Dünya dinleri > Yahudilik",
+        "Dünya dinleri > Hristiyanlık",
+        "Dünya dinleri > Hint dinleri",
+        "Dünya dinleri > Çin dinleri"
+      ],
+      "featured": false,
+      "version": 42,
+      "file": "dosyalar/tyt-din-kulturu/v42.balpy",
+      "sizeBytes": 657509,
+      "sha256": "9189b55e99a3c60d06432f5ec6ec23f2536286ddcce3cacbb9e69a7ce6267eb5",
+      "counts": {
+        "notes": 202,
+        "cards": 150,
+        "questions": 338,
+        "tasks": 270
+      },
+      "sample": {
+        "card": {
+          "front": "İslam’da bilgi kaynakları",
+          "back": "Salim duyular, selim akıl, doğru haber"
+        },
+        "question": {
+          "stem": "Birinci öğrenci bir kandilin yandığını görüyor. İkincisi, yanan kandillerin ısı yaydığı bilgisinden hareketle bu kandilin de ısı yayacağı sonucuna varıyor. Üçüncüsü bir inanç konusunu vahiyden öğreniyor. Başlıca dayanakları hangi sıradadır?",
+          "choices": [
+            "Sadık haber, selim akıl, ilham",
+            "Salim duyular, sadık haber, selim akıl",
+            "Salim duyular, selim akıl, sadık haber",
+            "Sadık haber, sezgi, salim duyular",
+            "Selim akıl, salim duyular, sezgi"
+          ],
+          "solution": "Üç durum sırasıyla duyu, akıl ve doğru haberin öne çıktığı örneklerdir.",
+          "answer": 2
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "ayt-turk-dili-ve-edebiyati",
+      "title": "AYT Türk Dili ve Edebiyatı",
+      "subject": "Türk Dili ve Edebiyatı",
+      "exam": "ayt",
+      "color": "#CE8898",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "Edebî türler, dönemler, akımlar ve yazarların eserleri.",
+      "topics": [
+        "Anlam bilgisi > Sözcükte ve cümlede anlam",
+        "Anlam bilgisi > Paragraf ve metin yorumu",
+        "Edebiyata giriş ve şiir bilgisi > Edebiyat, dönemler ve metinlerin sınıflandırılması",
+        "Edebiyata giriş ve şiir bilgisi > Ölçü, uyak ve redif",
+        "Edebiyata giriş ve şiir bilgisi > Nazım birimleri, biçimler ve şiir türleri",
+        "Edebiyata giriş ve şiir bilgisi > Söz sanatları ve imge",
+        "Anlatmaya bağlı metinler > Hikâye ve romanda anlatıcı, zaman ve teknik",
+        "Anlatmaya bağlı metinler > Masal, fabl ve halk anlatıları",
+        "İslamiyet öncesi ve geçiş dönemi > Sözlü şiir ve gelenek",
+        "İslamiyet öncesi ve geçiş dönemi > Türk ve dünya destanları ile efsane",
+        "İslamiyet öncesi ve geçiş dönemi > Göktürk ve Uygur dönemi yazılı ürünleri",
+        "İslamiyet öncesi ve geçiş dönemi > Geçiş döneminin dört temel eseri",
+        "Halk edebiyatı > Dede Korkut ve halk hikâyeleri",
+        "Halk edebiyatı > Anonim halk şiiri",
+        "Halk edebiyatı > Âşık tarzı halk edebiyatı",
+        "Halk edebiyatı > Dinî-tasavvufi halk edebiyatı",
+        "Divan edebiyatı > Gazel, kaside ve beyitli biçimler",
+        "Divan edebiyatı > Rubai, tuyuğ, şarkı ve bentli biçimler",
+        "Divan edebiyatı > Divan şairleri ve mazmunlar",
+        "Divan edebiyatı > Divan nesri ve mesneviler",
+        "Tanzimat edebiyatı > Şiir ve düşünce",
+        "Tanzimat edebiyatı > Roman ve hikâye",
+        "Tanzimat edebiyatı > Tiyatro ve gazetecilik",
+        "Servetifünun ve Fecriati > Servetifünun şiiri",
+        "Servetifünun ve Fecriati > Servetifünun romanı ve hikâyesi",
+        "Servetifünun ve Fecriati > Fecriati ve bağımsız sanatçılar",
+        "Millî Edebiyat > Şiir ve Yeni Lisan",
+        "Millî Edebiyat > Hikâye ve roman",
+        "Cumhuriyet Dönemi şiiri > Saf şiir ve hececiler",
+        "Cumhuriyet Dönemi şiiri > Toplumcu şiir ve Garip",
+        "Cumhuriyet Dönemi şiiri > İkinci Yeni ve 1960 sonrası şiir",
+        "Cumhuriyet Dönemi şiiri > 1960 sonrası şiir ve yaşayan halk şiiri",
+        "Cumhuriyet Dönemi anlatısı > Millî duyarlılık ve toplumcu anlatı",
+        "Cumhuriyet Dönemi anlatısı > Bireyin iç dünyası ve modernist anlatı",
+        "Cumhuriyet Dönemi anlatısı > Cumhuriyet hikâyesi ve küçürek öykü",
+        "Türk dünyası ve dünya edebiyatı > Şiir ve romanda kültürel bağlam",
+        "Tiyatro > Geleneksel Türk tiyatrosu",
+        "Tiyatro > Tiyatro türleri ve sahne dili",
+        "Tiyatro > Cumhuriyet Dönemi tiyatrosu",
+        "Öğretici metinler > Deneme, makale, eleştiri ve sohbet",
+        "Öğretici metinler > Anı, günlük, mektup, gezi ve yaşam öyküsü",
+        "Öğretici metinler > Haber, röportaj ve sözlü anlatım",
+        "Yazma ve sözlü iletişim > Metin planı, kaynak kullanımı ve sunum",
+        "Edebî akımlar > Klasisizm, romantizm, realizm ve natüralizm",
+        "Edebî akımlar > Parnasizm, sembolizm ve modern akımlar"
+      ],
+      "featured": false,
+      "version": 53,
+      "file": "dosyalar/ayt-turk-dili-ve-edebiyati/v53.balpy",
+      "sizeBytes": 1104062,
+      "sha256": "fb9cd550d633c5bf2de815dfd66b1da84a5e98b8579e6a480e1bc21fdf8876a8",
+      "counts": {
+        "notes": 371,
+        "cards": 344,
+        "questions": 551,
+        "tasks": 461
+      },
+      "sample": {
+        "card": {
+          "front": "Gerçek / mecaz / terim anlam",
+          "back": "Temel anlam / temel anlamdan uzaklaşma / bir bilim ya da sanat dalına özgü"
+        },
+        "question": {
+          "stem": "‘Editör, ilk bölümdeki ağır cümleleri bölünce okurlar metni daha kolay izledi.’ cümlesindeki ‘ağır’ sözcüğünün bağlamdaki karşılığı hangisidir?",
+          "choices": [
+            "Güç anlaşılan",
+            "Üzüntü veren",
+            "Yavaş hareket eden",
+            "Sert ve kırıcı",
+            "Ciddiyet uyandıran"
+          ],
+          "solution": "‘Ağır’ burada ‘güç anlaşılan’ anlamındadır.",
+          "answer": 0
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "ayt-tarih-1",
+      "title": "AYT Tarih-1",
+      "subject": "Tarih",
+      "exam": "ayt",
+      "color": "#DAAE74",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "İlk uygarlıklardan günümüze temel gelişmeler, devletler ve değişen toplum yapıları.",
+      "topics": [
+        "Tarih bilimi ve İlk Çağ > Tarih araştırması ve ilk uygarlıklar",
+        "Orta Çağ ve ilk Türk devletleri > Orta Çağ ve Türk devletlerinin kuruluşu",
+        "İslam tarihi ve Türk-İslam devletleri > İslamiyet’in doğuşu ve yayılışı",
+        "İslam tarihi ve Türk-İslam devletleri > Türk-İslam devletleri ve Anadolu",
+        "Osmanlı siyaseti (1302–1595) > Kuruluştan Kanuni’ye Osmanlı siyaseti",
+        "Osmanlı teşkilatı ve toplumu > Ordu, eğitim ve sosyal kurumlar",
+        "Osmanlı teşkilatı ve toplumu > Devlet yönetimi ve toprak düzeni",
+        "Değişim çağında Osmanlı > Siyasi dengeler ve yenileşme hareketleri",
+        "Değişim çağında Osmanlı > Denge siyaseti, anayasa ve sanayileşme",
+        "XX. yüzyıl başında Osmanlı > Mustafa Kemal ve dünya savaşına giden süreç",
+        "Millî Mücadele > İşgallerden Meclisin açılışına",
+        "Millî Mücadele > Cepheler, ateşkes ve barış",
+        "Atatürk dönemi > Cumhuriyetin kuruluşu ve inkılaplar",
+        "Atatürk dönemi > Atatürk ilkeleri, ekonomi ve dış politika",
+        "İki savaş ve Soğuk Savaş dönemi > İki savaş arası dönem ve İkinci Dünya Savaşı",
+        "İki savaş ve Soğuk Savaş dönemi > Soğuk Savaş ve Türkiye’de demokratikleşme",
+        "1960 sonrası Türkiye ve dünya > Yumuşama, Türkiye ve Kıbrıs",
+        "1960 sonrası Türkiye ve dünya > Türkiye’de dönüşüm ve yeni dünya düzeni",
+        "1990 sonrası Türkiye ve dünya > Yakın dönemde Türkiye ve çevresi"
+      ],
+      "featured": false,
+      "version": 3,
+      "file": "dosyalar/ayt-tarih-1/v3.balpy",
+      "sizeBytes": 626536,
+      "sha256": "1cf1f42f5475ef00e6b4a7f7b5ada7ef93e5444075571e134e98eadcf2578477",
+      "counts": {
+        "notes": 185,
+        "cards": 214,
+        "questions": 275,
+        "tasks": 230
+      },
+      "sample": {
+        "card": {
+          "front": "Tarih araştırmasının aşamaları",
+          "back": "Tarama, tasnif, tahlil, tenkit, terkip"
+        },
+        "question": {
+          "stem": "Bir kıtlığı araştıran tarihçi fiyat defterleriyle yağış kayıtlarını karşılaştırmış, verilerin güvenilirliğini incelemiştir. Güvenebildiği bulgulardan kıtlığın nedenlerine ilişkin bir açıklama kurması hangi aşamadır?",
+          "choices": [
+            "Tarama",
+            "Terkip",
+            "Tasnif",
+            "Tahlil",
+            "Dış tenkit"
+          ],
+          "solution": "Terkip, eleştiriden geçirilen bulguları bir tarihsel açıklamada birleştirme aşamasıdır.",
+          "answer": 1
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "ayt-tarih-2",
+      "title": "AYT Tarih-2",
+      "subject": "Tarih",
+      "exam": "ayt",
+      "color": "#DAAE74",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "Tarih-1’i tamamlayan çalışmalar. İlk Çağ’dan günümüze kurumları, antlaşmaları ve toplumsal dönüşümleri ayrıntılı incele.",
+      "topics": [
+        "Tarih bilimi ve İlk Çağ > Yardımcı bilimler, yerleşimler ve hukuk",
+        "Orta Çağ ve ilk Türk devletleri > Feodal ilişkiler ve Türklerde toplum düzeni",
+        "İslam tarihi ve Türk-İslam devletleri > Dört Halife, hanedanlar ve bilim",
+        "İslam tarihi ve Türk-İslam devletleri > Türk-İslam dünyasında yönetim ve kültür",
+        "Osmanlı siyaseti (1302–1595) > İskân, taht mücadeleleri ve deniz siyaseti",
+        "Osmanlı teşkilatı ve toplumu > Askerî sınıflar ve Osmanlı eğitim kurumları",
+        "Osmanlı teşkilatı ve toplumu > Divan üyeleri, eyaletler ve maliye",
+        "Değişim çağında Osmanlı > XVII ve XVIII. yüzyıllarda diplomasi ve ıslahatlar",
+        "Değişim çağında Osmanlı > Boğazlar, modernleşme ve mali denetim",
+        "XX. yüzyıl başında Osmanlı > Askerî görevler, savaş ve diplomasi",
+        "Millî Mücadele > Cemiyetler, Temsil Heyeti ve Meclisin yetkileri",
+        "Millî Mücadele > Sınır antlaşmaları ve Lozan kararları",
+        "Atatürk dönemi > Siyasi partiler, hukuk ve toplumsal değişim",
+        "Atatürk dönemi > İlkelerin uygulamaları ve diplomatik sorunlar",
+        "İki savaş ve Soğuk Savaş dönemi > Ekonomik bunalım, savaş ve Türkiye",
+        "İki savaş ve Soğuk Savaş dönemi > Bloklar, bölgesel ittifaklar ve toplumsal değişim",
+        "1960 sonrası Türkiye ve dünya > Silahsızlanma ve bölgesel krizler",
+        "1960 sonrası Türkiye ve dünya > Siyasi müdahaleler, ekonomi ve yeni iş birlikleri",
+        "1990 sonrası Türkiye ve dünya > Toplumsal değişim ve uluslararası krizler"
+      ],
+      "featured": false,
+      "version": 3,
+      "file": "dosyalar/ayt-tarih-2/v3.balpy",
+      "sizeBytes": 555450,
+      "sha256": "cf60a0f888dfff97b72759e36b286ba8a0801fe633c78167724c927ab2be4877",
+      "counts": {
+        "notes": 172,
+        "cards": 157,
+        "questions": 262,
+        "tasks": 217
+      },
+      "sample": {
+        "card": {
+          "front": "Filoloji / Etnografya / Antropoloji",
+          "back": "Dil-metin / yaşayan kültür / insan"
+        },
+        "question": {
+          "stem": "Bir mezarlık araştırmasında diş kalıntılarındaki aşınma örüntüleri karşılaştırılarak insanların beslenme alışkanlıkları araştırılıyor. Bu inceleme en doğrudan hangi uzmanlığa girer?",
+          "choices": [
+            "Filoloji",
+            "Heraldik",
+            "Epigrafi",
+            "Biyolojik antropoloji",
+            "Diplomatik"
+          ],
+          "solution": "İnsan kalıntılarındaki biyolojik izlerin yorumu biyolojik antropolojinin alanıdır.",
+          "answer": 3
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "ayt-cografya-1",
+      "title": "AYT Coğrafya-1",
+      "subject": "Coğrafya",
+      "exam": "ayt",
+      "color": "#60BCA8",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "Ekosistemler, nüfus, Türkiye ekonomisi, bölgeler ve çevre üzerine ortak konular.",
+      "topics": [
+        "Ekosistemler > Biyoçeşitlilik ve biyomlar",
+        "Ekosistemler > Enerji akışı ve madde döngüleri",
+        "Ekstrem olaylar ve iklim değişimi > Ekstrem doğa olayları",
+        "Nüfus politikaları > Dünya nüfus politikaları",
+        "Nüfus politikaları > Türkiye’nin nüfus projeksiyonları",
+        "Yerleşme ve şehirleşme > Şehirlerin fonksiyonları ve etki alanları",
+        "Yerleşme ve şehirleşme > Türkiye’de kırsal yerleşme tipleri",
+        "Yerleşme ve şehirleşme > Sanayileşme, şehirleşme ve göç",
+        "Ekonomik faaliyetler > Üretim, dağıtım ve tüketim",
+        "Ekonomik faaliyetler > Doğal kaynaklar ve Türkiye’de ekonomi",
+        "Türkiye’de tarım > Tarım yöntemleri",
+        "Türkiye’de tarım > Tarım ürünlerinin dağılışı",
+        "Türkiye’de tarım > Hayvancılık, ormancılık ve balıkçılık",
+        "Türkiye’de maden, enerji ve sanayi > Türkiye’nin maden ve enerji kaynakları",
+        "Türkiye’de maden, enerji ve sanayi > Sanayi kolları ve dağılışı",
+        "Bölgeler ve kalkınma > Türkiye’de işlevsel bölgeler",
+        "Bölgeler ve kalkınma > Bölgesel kalkınma projeleri",
+        "Türkiye’de hizmet sektörü > Ulaşım ağları",
+        "Türkiye’de hizmet sektörü > İç ve dış ticaret",
+        "Türkiye’de hizmet sektörü > Turizm potansiyeli",
+        "Kültür ve medeniyet > İlk medeniyetler ve çevre",
+        "Kültür ve medeniyet > Kültür bölgeleri ve Türk kültürü",
+        "Küresel ekonomi ve ulaşım > Dünya ticareti ve gelişmişlik farkları",
+        "Küresel ekonomi ve ulaşım > Dünya ulaşım hatları ve boğazlar",
+        "Küresel ekonomi ve ulaşım > Enerji nakil hatları",
+        "Jeopolitik ve uluslararası ilişkiler > Türkiye’nin konumu ve ulaşım yolları",
+        "Jeopolitik ve uluslararası ilişkiler > Uluslararası örgütler",
+        "Jeopolitik ve uluslararası ilişkiler > Çatışma alanları ve ortak kaynaklar",
+        "Çevre ve toplum > Kirlilik ve ekolojik ayak izi",
+        "Çevre ve toplum > Atık yönetimi ve çevre politikaları"
+      ],
+      "featured": false,
+      "version": 2,
+      "file": "dosyalar/ayt-cografya-1/v2.balpy",
+      "sizeBytes": 700612,
+      "sha256": "6df0760a25b94437c7cdae83821d2492f93df838dcd8f4ba950dff2bb1d947a9",
+      "counts": {
+        "notes": 225,
+        "cards": 159,
+        "questions": 353,
+        "tasks": 289
+      },
+      "sample": {
+        "card": {
+          "front": "Biyoçeşitlilik düzeyleri",
+          "back": "Genetik, tür, ekosistem"
+        },
+        "question": {
+          "stem": "Bir vadideki bitkinin binlerce bireyi bulunuyor. Doğal popülasyonlarının tamamı bu vadiyle sınırlı. Bu bilgiden doğrudan ne çıkarılır?",
+          "choices": [
+            "Vadide genetik çeşitliliği kesinlikle sıfırdır.",
+            "Bitki bütün yakın vadilerde doğal olarak yaşar.",
+            "Vadide tek bitki türü vardır.",
+            "Bitki vadiye endemiktir.",
+            "Bitki birey sayısı bakımından kesinlikle nadirdir."
+          ],
+          "solution": "Doğal yayılışın tümünün bir vadiyle sınırlı olması endemizmi gösterir.",
+          "answer": 3
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "ayt-cografya-2",
+      "title": "AYT Coğrafya-2",
+      "subject": "Coğrafya",
+      "exam": "ayt",
+      "color": "#60BCA8",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "Coğrafya-1’i tamamlayan çalışmalar. Su ekosistemleri, iklim değişimi, nüfus politikaları ve üretim ilişkilerini derinleştir.",
+      "topics": [
+        "Ekosistemler > Ekosistemin bileşenleri ve su ekosistemleri",
+        "Ekstrem olaylar ve iklim değişimi > Küresel iklim değişimi",
+        "Nüfus politikaları > Türkiye’de nüfus politikalarının dönemleri",
+        "Yerleşme ve şehirleşme > Kentlerin işlevleri ve geleceğin yerleşmeleri",
+        "Ekonomik faaliyetler > Üretim koşulları, madenler ve enerji ekonomisi",
+        "Küresel ekonomi ve ulaşım > Ulaşım, turizm ve küresel üretim ağları",
+        "Jeopolitik ve uluslararası ilişkiler > Türkiye’nin çevresi ve teknolojinin etkileri",
+        "Çevre ve toplum > Kirlilik, taşıma kapasitesi ve mirasın korunması"
+      ],
+      "featured": false,
+      "version": 2,
+      "file": "dosyalar/ayt-cografya-2/v2.balpy",
+      "sizeBytes": 212947,
+      "sha256": "c5f0dac3654a6f408e93c185ad13f62c30b7116cccb9b9e3aea2ee49f8f15033",
+      "counts": {
+        "notes": 65,
+        "cards": 45,
+        "questions": 105,
+        "tasks": 85
+      },
+      "sample": {
+        "card": {
+          "front": "Enerji / Madde",
+          "back": "Tek yönlü akar / döngü yapar"
+        },
+        "question": {
+          "stem": "Kapalı bir cam kaptaki bitki ve küçük otçullar dışarıdan ışık alıyor. Kap uzun süre karanlığa alınırsa ağın yeni organik madde üretimi neden azalır?",
+          "choices": [
+            "Ayrıştırıcılar ışık olmadığında mineral maddeleri enerjiye dönüştürmeyi bırakır.",
+            "Otçullar toprağın minerallerini doğrudan organik maddeye çevirmeye başlar.",
+            "Fotosentez için kullanılabilir ışık girdisi ortadan kalkar.",
+            "Işık, karanlıkta ısı olarak besin ağına geri dönmeye başlar.",
+            "Karanlık, kap içindeki bütün suyu canlı bileşene dönüştürür."
+          ],
+          "solution": "Karanlıkta kullanılabilir ışık girişi olmadığından organik maddedeki enerji yenilenemez.",
+          "answer": 2
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "ayt-felsefe-grubu",
+      "title": "AYT Felsefe Grubu",
+      "subject": "Felsefe Grubu",
+      "exam": "ayt",
+      "color": "#8E9BD6",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "Felsefi düşüncenin gelişimi, psikoloji, sosyoloji ve mantık.",
+      "topics": [
+        "İlk Çağ ve Orta Çağ felsefesi > Felsefenin doğuşu ve ilk filozoflar",
+        "İlk Çağ ve Orta Çağ felsefesi > Arkhe ve değişim tartışması",
+        "İlk Çağ ve Orta Çağ felsefesi > Sofistler ve Sokrates",
+        "İlk Çağ ve Orta Çağ felsefesi > Platon, Aristoteles ve Helenistik felsefe",
+        "İlk Çağ ve Orta Çağ felsefesi > Hristiyan felsefesi ve tümeller tartışması",
+        "İlk Çağ ve Orta Çağ felsefesi > İslam felsefesi, çeviri hareketi ve tasavvuf",
+        "Yeni Çağ ve 20. yüzyıl felsefesi > Rönesans, bilimsel yöntem ve ütopyalar",
+        "Yeni Çağ ve 20. yüzyıl felsefesi > 17. yüzyıl: Descartes, Spinoza, Hobbes ve Leibniz",
+        "Yeni Çağ ve 20. yüzyıl felsefesi > Aydınlanma: Locke, Hume, Rousseau ve Montesquieu",
+        "Yeni Çağ ve 20. yüzyıl felsefesi > Kant, Hegel ve 19. yüzyıl düşünürleri",
+        "Yeni Çağ ve 20. yüzyıl felsefesi > 20. yüzyıl felsefe akımları",
+        "Yeni Çağ ve 20. yüzyıl felsefesi > Nietzsche, Bergson, Kuhn ve Popper",
+        "Yeni Çağ ve 20. yüzyıl felsefesi > Türkiye’de felsefe",
+        "Felsefi metin çözümleme > Dönemin problemleri ve karşıt görüşler",
+        "Psikoloji bilimi ve gelişim > Psikolojinin konusu, amaçları ve yöntemleri",
+        "Psikoloji bilimi ve gelişim > Kalıtım, çevre ve yaşam boyu gelişim",
+        "Öğrenme, bellek ve düşünme > Koşullanma, model alma ve kavrayış",
+        "Öğrenme, bellek ve düşünme > Bellek ve unutma",
+        "Öğrenme, bellek ve düşünme > Düşünme, problem çözme, dil ve zekâ",
+        "Sosyal psikoloji ve ruh sağlığı > Sosyal biliş ve sosyal etki",
+        "Sosyal psikoloji ve ruh sağlığı > Kişilik, stres ve ruh sağlığı",
+        "Sosyolojiye giriş > Sosyolojinin konusu, doğuşu ve yöntemleri",
+        "Sosyolojiye giriş > Türkiye’de sosyoloji ve sosyalleşme",
+        "Birey ve toplumsal yapı > Statü, rol, değer, norm ve toplumsal kontrol",
+        "Birey ve toplumsal yapı > Toplumsal tabakalaşma ve hareketlilik",
+        "Toplumsal değişme ve kültür > Değişme, modernleşme ve küreselleşme",
+        "Toplumsal değişme ve kültür > Kültürün ögeleri, süreçleri ve bakış açıları",
+        "Toplumsal kurumlar > Aile, eğitim ve din",
+        "Toplumsal kurumlar > Evlilik ve yerleşim biçimleri",
+        "Toplumsal kurumlar > Ekonomi ve siyaset",
+        "Mantığa giriş > Mantığın konusu ve akıl ilkeleri",
+        "Mantığa giriş > Akıl yürütme türleri",
+        "Klasik mantık > Kavram, terim, içlem ve kaplam",
+        "Klasik mantık > Beş tümel, kavram ilişkileri ve tanım",
+        "Klasik mantık > Önermeler",
+        "Klasik mantık > Karşıolum ve döndürme",
+        "Klasik mantık > Kıyas: yapısı, kuralları ve türleri",
+        "Sembolik mantık > Eklemler ve doğruluk çizelgesi",
+        "Sembolik mantık > Tutarlılık, geçerlilik ve çok değerli mantık",
+        "Sembolik mantık > Niceleme mantığı ve yüklemler"
+      ],
+      "featured": false,
+      "version": 59,
+      "file": "dosyalar/ayt-felsefe-grubu/v59.balpy",
+      "sizeBytes": 1228810,
+      "sha256": "a46948f583a259dc0a896de72ffc4d8b47b1066923adb9782d8529cf89f9b67e",
+      "counts": {
+        "notes": 446,
+        "cards": 207,
+        "questions": 592,
+        "tasks": 519
+      },
+      "sample": {
+        "card": {
+          "front": "Mitos / Logos",
+          "back": "Efsaneyle / akılla açıklama"
+        },
+        "question": {
+          "stem": "Bir görevli, ekim zamanını belirlemek için gökyüzündeki düzenli değişimleri bir çizelgeye işliyor. Bir düşünür ise bu düzenin hangi nedene dayandığını araştırıyor. İki çalışmayı ayıran ölçüt hangisidir?",
+          "choices": [
+            "Bilginin mutlaka söze mi yazıya mı döküldüğü",
+            "Gök olaylarının ne kadar sık tekrar ettiği",
+            "Gözlemlerin hangi ülkede yapıldığı",
+            "Her iki çalışmanın da sonuç verip vermediği",
+            "Bilginin hangi amaç için arandığı"
+          ],
+          "solution": "Ortak gözlem konusu farklı araştırma amaçlarına hizmet edebilir.",
+          "answer": 4
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "ayt-din-kulturu",
+      "title": "AYT Din Kültürü ve Ahlak Bilgisi",
+      "subject": "Din Kültürü ve Ahlak Bilgisi",
+      "exam": "ayt",
+      "color": "#6ABDA1",
+      "updated": "2026-12-22",
+      "status": "published",
+      "description": "Dünya ve ahiret, Kur’an kavramları, inanç meseleleri, İslam ve bilim, tasavvuf, güncel dinî meseleler ve dünya dinleri.",
+      "topics": [
+        "Dünya ve ahiret > Varoluşun amacı ve sorumluluk",
+        "Dünya ve ahiret > Ahiret hayatının kavramları",
+        "Dünya ve ahiret > Cenaze, taziye ve vefat edenin hakları",
+        "Dünya ve ahiret > Bakara 153–157’de sabır ve imtihan",
+        "Kur’an’a göre Hz. Muhammed > Beşerî yön ve örnek şahsiyet",
+        "Kur’an’a göre Hz. Muhammed > Tebliğ, tebyin, teşri ve temsil",
+        "Kur’an’a göre Hz. Muhammed > Sünnet, hadis kaynakları ve Ehl-i Beyt",
+        "Kur’an’a göre Hz. Muhammed > Ahzâb 45–46’da peygamberlik görevleri",
+        "Kur’an kavramları > Hidayet ve sırat-ı müstakim",
+        "Kur’an kavramları > İhsan, ihlas ve takva",
+        "Kur’an kavramları > Cihat ve mücahede kavramlarının bağlamı",
+        "Kur’an kavramları > Salih amel ve Kehf 107–110",
+        "İnançla ilgili meseleler > Teizm, deizm ve diğer inanç yaklaşımları",
+        "İnançla ilgili meseleler > Kötülük problemi ve bilgi sınırı",
+        "İnançla ilgili meseleler > Yeni dinî akımlar ve din istismarı",
+        "Yahudilik ve Hristiyanlık > Yahudilikte tarih, inanç ve pratik",
+        "Yahudilik ve Hristiyanlık > Hristiyanlıkta tarih, inanç ve pratik",
+        "İslam ve bilim > Din, bilim ve araştırma",
+        "İslam ve bilim > Eğitim, araştırma ve sağlık kurumları",
+        "İslam ve bilim > Bilginler ve çalışmaların etkisi",
+        "İslam ve bilim > Fâtır 27–28’de doğa ve bilgi",
+        "Anadolu’da İslam > Türklerin Müslüman olması ve yayılma yolları",
+        "Anadolu’da İslam > Fıkıh, inanç ve kültürü etkileyen şahsiyetler",
+        "Anadolu’da İslam > Nisâ 69’da güzel örneklik",
+        "Tasavvufi yorumlar > Tasavvufun oluşumu ve ahlaki boyutu",
+        "Tasavvufi yorumlar > Yesevîlik, Kadirîlik, Rifâîlik, Mevlevîlik ve Nakşibendîlik",
+        "Tasavvufi yorumlar > Alevilik-Bektaşilikte erkân ve temel kavramlar",
+        "Tasavvufi yorumlar > Hucurât 10’da kardeşlik ve barış",
+        "Güncel dinî meseleler > Dinî meselelerde kaynak, ölçü ve danışma",
+        "Güncel dinî meseleler > Ekonomik hayat, emek ve mülkiyet",
+        "Güncel dinî meseleler > Gıda, helal ve bağımlılıkla ilgili ilkeler",
+        "Güncel dinî meseleler > Tıbbi meselelerde dinî ve ahlaki değerlendirme",
+        "Güncel dinî meseleler > En’âm 151–152’de temel haklar",
+        "Hint ve Çin dinleri > Hinduizm",
+        "Hint ve Çin dinleri > Budizm",
+        "Hint ve Çin dinleri > Konfüçyanizm",
+        "Hint ve Çin dinleri > Taoizm"
+      ],
+      "featured": false,
+      "version": 42,
+      "file": "dosyalar/ayt-din-kulturu/v42.balpy",
+      "sizeBytes": 471741,
+      "sha256": "df386e2b2d28bd334a3e99c4edeafc043541c8c7bdb38c6597ef5a9db4ed87eb",
+      "counts": {
+        "notes": 119,
+        "cards": 63,
+        "questions": 267,
+        "tasks": 193
+      },
+      "sample": {
+        "card": {
+          "front": "İnsanın yaratılış amacı (Zâriyât 56)",
+          "back": "Allah’a kulluk"
+        },
+        "question": {
+          "stem": "Bir öğrenci ibadetlerini yerine getirdiğini, ancak ortak işte görevini üstlenmesinin kullukla ilgisi olmadığını söylüyor. İslam düşüncesindeki kulluk anlayışına uygun değerlendirme hangisidir?",
+          "choices": [
+            "Kulluk yalnız başkası yokken yapılan davranışlardan oluşur.",
+            "Kulluk ibadetleri kapsadığı gibi günlük hayatta verilen sözü tutma sorumluluğuna da yansır.",
+            "Ortak görevler, ancak karşılığında ödül varsa sorumluluk doğurur.",
+            "Başkalarına verilen sözler iradeyle bağlantısızdır.",
+            "İnsan günlük kararlarını sorumluluğundan tümüyle ayrı tutar."
+          ],
+          "solution": "Bu anlayış, ibadetle günlük dürüstlük ve sorumluluk arasında bağ kurar.",
+          "answer": 1
+        }
+      },
+      "taskBased": true
+    },
+    {
+      "id": "ydt-ingilizce",
+      "title": "YDT İngilizce",
+      "subject": "İngilizce",
+      "exam": "ydt",
+      "color": "#E6C35C",
+      "updated": "2026-12-19",
+      "status": "published",
+      "description": "38 konuda dil bilgisinden okuma, diyalog ve çeviri sorularına ilerle. Zaman eksenleri ve paralel çevirilerle Türkçe açıklamalı 114 kart ve 118 çözümlü soruyla çalış.",
+      "topics": [
+        "Zamanlar > Present zamanlar",
+        "Zamanlar > Past zamanlar ve used to",
+        "Zamanlar > Perfect zamanlar ve zaman uyumu",
+        "Zamanlar > Gelecek zaman yapıları",
+        "Kipler (modals) > Yetenek, izin ve zorunluluk",
+        "Kipler (modals) > Olasılık, çıkarım ve geçmiş",
+        "Fiil yapıları > Edilgen çatı ve ettirgen yapılar",
+        "Fiil yapıları > Gerund ve infinitive",
+        "Koşul, dilek ve devrik yapılar > Koşul cümleleri",
+        "Koşul, dilek ve devrik yapılar > Wish, if only ve would rather",
+        "Koşul, dilek ve devrik yapılar > Devrik yapılar ve vurgu",
+        "Yan cümleler > Sıfat cümlecikleri",
+        "Yan cümleler > Kısaltılmış yan cümleler",
+        "Yan cümleler > İsim cümlecikleri ve dolaylı anlatım",
+        "Bağlaçlar ve geçiş ifadeleri > Zaman bağlaçları",
+        "Bağlaçlar ve geçiş ifadeleri > Sebep, amaç ve sonuç bağlaçları",
+        "Bağlaçlar ve geçiş ifadeleri > Karşıtlık ve beklenmedik sonuç",
+        "Bağlaçlar ve geçiş ifadeleri > İkili bağlaçlar",
+        "Bağlaçlar ve geçiş ifadeleri > Cümleler arası geçiş ifadeleri",
+        "İsim, sıfat ve edat yapıları > İsimler ve artikeller",
+        "İsim, sıfat ve edat yapıları > Karşılaştırma yapıları",
+        "İsim, sıfat ve edat yapıları > Belirleyiciler ve miktar sözcükleri",
+        "İsim, sıfat ve edat yapıları > Zamirler",
+        "İsim, sıfat ve edat yapıları > Edatlar ve edat öbekleri",
+        "Sözcük bilgisi > Sözcük türetme ve eşdizimler",
+        "Sözcük bilgisi > Phrasal verbler",
+        "Sözcük bilgisi > Bağlamdan sözcük anlamı",
+        "Cümle düzeyinde soru tipleri > Cloze test",
+        "Cümle düzeyinde soru tipleri > Cümle tamamlama",
+        "Cümle düzeyinde soru tipleri > İngilizceden Türkçeye çeviri",
+        "Cümle düzeyinde soru tipleri > Türkçeden İngilizceye çeviri",
+        "Cümle düzeyinde soru tipleri > Anlamca en yakın cümle",
+        "Okuma ve paragraf soruları > Okuma: ana fikir ve amaç",
+        "Okuma ve paragraf soruları > Okuma: ayrıntı, çıkarım ve gönderim",
+        "Okuma ve paragraf soruları > Paragraf tamamlama",
+        "Okuma ve paragraf soruları > Anlam bütünlüğünü bozan cümle",
+        "Diyalog ve durum soruları > Diyalog tamamlama",
+        "Diyalog ve durum soruları > Duruma uygun söz"
+      ],
+      "sample": {
+        "card": {
+          "front": "Çeviri sorusunda ilk eleme neye göre yapılır?",
+          "back": "Ana cümlenin öznesi ve yüklemine göre; yüklemi yanlış aktaran şıklar elenir."
+        },
+        "question": {
+          "stem": "----, the researchers had to repeat the entire experiment.",
+          "choices": [
+            "Unless the results are published next month",
+            "Even though the data were completely accurate",
+            "Since the original samples had been contaminated",
+            "As soon as they repeat the measurements",
+            "While the laboratory will be renovated"
+          ],
+          "answer": 2,
+          "solution": "Ana eylemden önce gerçekleşen bozulma, tekrarın nedenini verir. Doğru cevap C."
+        }
+      },
+      "featured": false,
+      "version": 4,
+      "file": "dosyalar/ydt-ingilizce/v4.balpy",
+      "sizeBytes": 259681,
+      "sha256": "8c54e2aa9dcdad39c14b82fa62e316732fdf3f00109dd95a86ec0274876da6e6",
+      "counts": {
+        "notes": 38,
+        "cards": 114,
+        "questions": 118
+      },
+      "supplementalGroups": [
+        "nouns_articles",
+        "pronouns"
+      ]
+    },
+    {
+      "id": "ydt-almanca",
+      "title": "YDT Almanca",
+      "subject": "Almanca",
+      "exam": "ydt",
+      "color": "#E07A6F",
+      "updated": "2026-12-19",
+      "status": "published",
+      "description": "YDT’nin bütün soru türlerini 36 konuda çalış. Almanca metinleri paralel çevirilerle ve cümle çözümlemeleriyle incele. Türkçe açıklamalı 108 kart ve 110 çözümlü soruyla tekrar et.",
+      "topics": [
+        "İsim ve sıfat öbeği > Artikel, hâller ve n-çekimi",
+        "İsim ve sıfat öbeği > Kişi ve dönüşlü zamirler, dönüşlü fiiller",
+        "İsim ve sıfat öbeği > Sıfat çekimi (Adjektivdeklination)",
+        "İsim ve sıfat öbeği > Karşılaştırma ve je … desto",
+        "Edatlar > Akkusativ, Dativ ve iki yönlü edatlar",
+        "Edatlar > Genitiv alan edatlar",
+        "Edatlar > Edatlı fiiller ve da-/wo- birleşikleri",
+        "Zamanlar, kipler ve çatı > Zamanlar ve zaman uyumu",
+        "Zamanlar, kipler ve çatı > Modal fiiller ve tahmin anlamı",
+        "Zamanlar, kipler ve çatı > Edilgen yapı (Passiv) ve yerine geçen yapılar",
+        "Konjunktiv ve dolaylı anlatım > Konjunktiv II: dilek, koşul ve kibarlık",
+        "Konjunktiv ve dolaylı anlatım > Konjunktiv I ve dolaylı anlatım",
+        "Yan cümleler ve öbekler > Cümlede öge sırası ve fiilin yeri",
+        "Yan cümleler ve öbekler > İlgi cümleleri (Relativsätze)",
+        "Yan cümleler ve öbekler > zu’lu mastar, dass ve ob cümleleri",
+        "Yan cümleler ve öbekler > Ortaç öbekleri (Partizipialattribute)",
+        "Bağlaçlar ve bağdaşıklık > Zaman bildiren yan cümleler",
+        "Bağlaçlar ve bağdaşıklık > Sebep ve karşıtlık bağlaçları",
+        "Bağlaçlar ve bağdaşıklık > Amaç, yöntem ve sonuç bağlaçları",
+        "Bağlaçlar ve bağdaşıklık > Koşul ve karşılaştırmalı karşıtlık",
+        "Bağlaçlar ve bağdaşıklık > İki parçalı bağlaçlar",
+        "Bağlaçlar ve bağdaşıklık > Bağlayıcı zarflar ve metin bağdaşıklığı",
+        "Sözcük bilgisi > Sözcük türetme ve ayrılabilen fiiller",
+        "Sözcük bilgisi > İsim-fiil kalıpları (Nomen-Verb-Verbindungen)",
+        "Sözcük bilgisi > Bağlamda sözcük seçimi",
+        "Cümle düzeyinde soru tipleri > Boşluk doldurma (Lückentext)",
+        "Cümle düzeyinde soru tipleri > Cümle tamamlama",
+        "Cümle düzeyinde soru tipleri > Almancadan Türkçeye çeviri",
+        "Cümle düzeyinde soru tipleri > Türkçeden Almancaya çeviri",
+        "Cümle düzeyinde soru tipleri > Anlamca en yakın cümle",
+        "Okuma ve paragraf soruları > Okuma: ana düşünce ve ayrıntı",
+        "Okuma ve paragraf soruları > Okuma: çıkarım, gönderim ve tutum",
+        "Okuma ve paragraf soruları > Paragraf tamamlama",
+        "Okuma ve paragraf soruları > Anlam bütünlüğünü bozan cümle",
+        "Diyalog ve durum soruları > Diyalog tamamlama",
+        "Diyalog ve durum soruları > Duruma uygun söz (Redemittel)"
+      ],
+      "sample": {
+        "card": {
+          "front": "so … wie ile … als farkı",
+          "back": "so groß wie: eşitlik · größer als: fark"
+        },
+        "question": {
+          "stem": "Cümlede boş bırakılan yere uygun düşen sözcük veya ifadeyi bulunuz.\n\n---- der Prüfungszeit sind die Bibliotheken bis Mitternacht geöffnet.",
+          "choices": [
+            "Während",
+            "Seit",
+            "Gegenüber",
+            "Laut",
+            "Statt"
+          ],
+          "answer": 0,
+          "solution": "1. der Prüfungszeit dişil Genitiv veya Dativ olabilir. Anlam belirleyicidir.\n2. Sınav dönemi boyunca açık kalma anlatılıyor. während + Genitiv: süresince.\n3. seit başlangıç noktası, gegenüber karşısında, laut bilgi kaynağı, statt yerine anlamı verir."
+        }
+      },
+      "featured": false,
+      "version": 4,
+      "file": "dosyalar/ydt-almanca/v4.balpy",
+      "sizeBytes": 239522,
+      "sha256": "fce5838f5c48324d41941de9c2b347114ad4a2125d3e9378c501647d6886ab84",
+      "counts": {
+        "notes": 36,
+        "cards": 108,
+        "questions": 110
+      },
+      "supplementalGroups": [
+        "pronomen_reflexiv",
+        "satzbau"
+      ]
+    },
+    {
+      "id": "ydt-fransizca",
+      "title": "YDT Fransızca",
+      "subject": "Fransızca",
+      "exam": "ydt",
+      "color": "#7FA6E8",
+      "updated": "2026-12-19",
+      "status": "published",
+      "description": "39 konuda zamanlardan zamirlere, okuma, diyalog ve çeviri sorularına ilerle. Fransızca metinleri paralel çevirilerle ve zaman eksenleriyle incele. Türkçe açıklamalı 117 kart ve 120 çözümlü soruyla çalış.",
+      "topics": [
+        "Zamanlar > Passé composé ve imparfait",
+        "Zamanlar > Plus-que-parfait ve futur antérieur",
+        "Zamanlar > Gelecek zaman ve süre ifadeleri",
+        "Zamanlar > Passé simple ve yazı dili",
+        "Çatı ve kipler > Edilgen yapı",
+        "Çatı ve kipler > Dönüşlü fiiller (verbes pronominaux)",
+        "Çatı ve kipler > Koşul cümleleri: si ve conditionnel",
+        "Çatı ve kipler > Subjonctif: istek, duygu ve şüphe",
+        "Çatı ve kipler > Subjonctif isteyen bağlaçlar",
+        "Fiil yapıları ve dolaylı anlatım > Participe présent ve gérondif",
+        "Fiil yapıları ve dolaylı anlatım > Mastar yapıları ve fiil edatları",
+        "Fiil yapıları ve dolaylı anlatım > Dolaylı anlatım ve zaman uyumu",
+        "Zamirler > Nesne zamirleri: COD ve COI",
+        "Zamirler > En ve y zamirleri",
+        "Zamirler > İlgi zamirleri: qui, que, dont, où",
+        "Zamirler > Bileşik ilgi zamirleri: lequel ve ce qui",
+        "Zamirler > İşaret, iyelik ve belgisiz zamirler",
+        "Bağlaçlar > Neden ve sonuç ifadeleri",
+        "Bağlaçlar > Karşıtlık ve ödünleme",
+        "Bağlaçlar > Amaç ve zaman bağlaçları",
+        "İsim öbeği > Artikeller ve sıfat uyumu",
+        "Olumsuzluk, edat ve karşılaştırma > Olumsuzluk, ne… que ve vurgulama",
+        "Olumsuzluk, edat ve karşılaştırma > Edatlar ve edat öbekleri",
+        "Olumsuzluk, edat ve karşılaştırma > Karşılaştırma yapıları",
+        "Sözcük bilgisi > Sözcük türetme ve aileler",
+        "Sözcük bilgisi > Fiil kalıpları ve deyimler",
+        "Sözcük bilgisi > Yakın anlamlı sözcükler ve tonlar",
+        "Sözcük bilgisi > Bağlamda sözcük seçimi",
+        "Cümle düzeyinde soru tipleri > Paragrafta boşluk doldurma",
+        "Cümle düzeyinde soru tipleri > Cümle tamamlama",
+        "Cümle düzeyinde soru tipleri > Fransızcadan Türkçeye çeviri",
+        "Cümle düzeyinde soru tipleri > Türkçeden Fransızcaya çeviri",
+        "Cümle düzeyinde soru tipleri > Anlamca en yakın cümle",
+        "Okuma ve paragraf soruları > Okuma: ana düşünce ve ayrıntı",
+        "Okuma ve paragraf soruları > Okuma: çıkarım ve gönderim",
+        "Okuma ve paragraf soruları > Paragrafta boşluğa cümle",
+        "Okuma ve paragraf soruları > Anlam bütünlüğünü bozan cümle",
+        "Diyalog ve durum soruları > Diyalog tamamlama",
+        "Diyalog ve durum soruları > Duruma uygun söz"
+      ],
+      "sample": {
+        "card": {
+          "front": "“Bien que” hangi kipi ister ve Türkçe karşılığı nedir?",
+          "back": "Subjonctif ister; “-e rağmen, -sa da”: Bien qu'il soit malade, il travaille."
+        },
+        "question": {
+          "stem": "Cümlede boş bırakılan yere uygun düşen ifadeyi bulunuz.\n\nLa vaccination est l'une des découvertes ---- la médecine moderne est la plus fière.",
+          "choices": [
+            "que",
+            "dont",
+            "qui",
+            "où",
+            "lesquelles"
+          ],
+          "answer": 1,
+          "solution": "“Aşılama, modern tıbbın en çok gurur duyduğu buluşlardan biridir.”"
+        }
+      },
+      "featured": false,
+      "version": 4,
+      "file": "dosyalar/ydt-fransizca/v4.balpy",
+      "sizeBytes": 265874,
+      "sha256": "7d681c9de3334d2943707b4be4f53a91312a66cc7b1a762b038cb6f614940d77",
+      "counts": {
+        "notes": 39,
+        "cards": 117,
+        "questions": 120
+      },
+      "supplementalGroups": [
+        "pronominal",
+        "article_accord"
+      ]
+    },
+    {
+      "id": "kpss-vatandaslik",
+      "title": "KPSS Vatandaşlık",
+      "subject": "Vatandaşlık",
+      "exam": "kpss",
+      "color": "#FF6B6B",
+      "description": "Hukukun temel kavramları, anayasa tarihi, 1982 Anayasası, yasama, yürütme, yargı ve idare.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 2,
+      "file": "dosyalar/kpss-vatandaslik/v2.balpy",
+      "sizeBytes": 96552,
+      "sha256": "8dc7e9469886a246b27838eba09253778332cfb57b64859ba7828ec8e5db82bb",
+      "topics": [
+        "Hukukun temel kavramları > Toplumsal düzen kuralları ve yaptırımlar",
+        "Hukukun temel kavramları > Hukukun kaynakları ve normlar hiyerarşisi",
+        "Hukukun temel kavramları > Hukukun dalları",
+        "Hukukun temel kavramları > Kişilik ve ehliyet",
+        "Anayasa tarihi ve genel esaslar > Osmanlı’dan 1982’ye anayasal gelişmeler",
+        "Anayasa tarihi ve genel esaslar > 1982 Anayasası’nın genel esasları",
+        "Temel hak ve ödevler > Temel hakların sınıflandırılması",
+        "Temel hak ve ödevler > Temel hakların sınırlanması ve durdurulması",
+        "Yasama > TBMM’nin yapısı ve seçimler",
+        "Yasama > Kanun yapımı ve TBMM’nin görevleri",
+        "Yasama > Meclisin denetim yolları ve milletvekilliği",
+        "Yürütme > Cumhurbaşkanının seçimi ve görevleri",
+        "Yürütme > Cumhurbaşkanlığı kararnamesi ve olağanüstü hâl",
+        "Yargı > Yargı organları ve ilkeleri",
+        "Yargı > Anayasa Mahkemesi ve Hâkimler ve Savcılar Kurulu",
+        "İdare hukuku > İdari teşkilat",
+        "İdare hukuku > Kamu görevlileri"
+      ],
+      "counts": {
+        "notes": 17,
+        "cards": 78,
+        "questions": 68
+      },
+      "sample": {
+        "card": {
+          "front": "Hukuku diğer toplumsal düzen kurallarından ayıran özellik",
+          "back": "Devlet gücüyle desteklenen maddi yaptırım"
+        },
+        "question": {
+          "stem": "Evlendirme memuru bulunmaksızın yapılan bir törenle kurulan \"evlilik\" hangi yaptırımla karşılaşır?",
+          "choices": [
+            "Nisbi butlan",
+            "Mutlak butlan",
+            "Yokluk",
+            "İdari para cezası",
+            "Tek taraflı bağlamazlık"
+          ],
+          "solution": "Memur önünde yapılmayan evlenmede kurucu unsur eksiktir, işlem yok hükmündedir.",
+          "answer": 2
+        }
+      }
+    },
+    {
+      "id": "kpss-tarih",
+      "title": "KPSS Tarih",
+      "subject": "Tarih",
+      "exam": "kpss",
+      "color": "#A66BFF",
+      "description": "İslamiyet öncesi Türk tarihinden çağdaş dünya tarihine KPSS konuları. Bol ezber kartı ve sorular.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 2,
+      "file": "dosyalar/kpss-tarih/v2.balpy",
+      "sizeBytes": 778009,
+      "sha256": "89e2c6cce722200d38740b823949fac5bde69faa1dee38ba6fb5d328c14b03b3",
+      "topics": [
+        "İslamiyet öncesi Türk tarihi > Orta Asya ve ilk Türk devletleri",
+        "İslamiyet öncesi Türk tarihi > İlk Türk devletlerinde kültür ve medeniyet",
+        "İslam tarihi ve Türk-İslam devletleri > İslamiyet’in doğuşu, Dört Halife, Emevîler ve Abbasîler",
+        "İslam tarihi ve Türk-İslam devletleri > İlk Türk-İslam devletleri",
+        "İslam tarihi ve Türk-İslam devletleri > Türk-İslam kültür ve medeniyeti",
+        "İslam tarihi ve Türk-İslam devletleri > Anadolu Selçuklu Devleti ve beylikler",
+        "Osmanlı siyasi tarihi > Kuruluş dönemi (1299–1453)",
+        "Osmanlı siyasi tarihi > Yükselme dönemi (1453–1579)",
+        "Osmanlı siyasi tarihi > XVII. yüzyıl: duraklama ve ıslahatlar",
+        "Osmanlı siyasi tarihi > XVIII. yüzyıl: savaşlar, Lale Devri ve ıslahatlar",
+        "Osmanlı siyasi tarihi > XIX. yüzyıl siyasi olayları ve denge politikası",
+        "Osmanlı siyasi tarihi > XX. yüzyıl başı ve I. Dünya Savaşı",
+        "Osmanlı kültür ve medeniyeti > Merkez teşkilatı ve yönetim",
+        "Osmanlı kültür ve medeniyeti > Taşra teşkilatı ve toprak sistemi",
+        "Osmanlı kültür ve medeniyeti > Ordu ve donanma",
+        "Osmanlı kültür ve medeniyeti > Eğitim, hukuk ve toplum",
+        "Osmanlı kültür ve medeniyeti > Bilim, sanat, mimari ve ekonomi",
+        "Yenileşme ve son dönem > II. Mahmud, Tanzimat ve Islahat",
+        "Yenileşme ve son dönem > Meşrutiyet ve fikir akımları",
+        "Yenileşme ve son dönem > Sanayi, ekonomi ve toplumsal değişim",
+        "Millî Mücadele > Mondros, işgaller ve cemiyetler",
+        "Millî Mücadele > Genelgeler, kongreler ve Misak-ı Millî",
+        "Millî Mücadele > TBMM, isyanlar ve Sevr",
+        "Millî Mücadele > Cepheler ve büyük zaferler",
+        "Millî Mücadele > Mudanya ve Lozan",
+        "Atatürk dönemi > Siyasi alanda inkılaplar",
+        "Atatürk dönemi > Hukuk, eğitim, kültür ve toplum inkılapları",
+        "Atatürk dönemi > Ekonomi inkılapları",
+        "Atatürk dönemi > Atatürk ilkeleri",
+        "Atatürk dönemi > Atatürk dönemi dış politika",
+        "Çağdaş Türk ve dünya tarihi > İki savaş arası ve II. Dünya Savaşı",
+        "Çağdaş Türk ve dünya tarihi > Soğuk Savaş ve Türkiye",
+        "Çağdaş Türk ve dünya tarihi > 1960 sonrası Türkiye ve dünya",
+        "Çağdaş Türk ve dünya tarihi > 1990 sonrası dünya ve Türkiye"
+      ],
+      "counts": {
+        "notes": 34,
+        "cards": 772,
+        "questions": 324
+      },
+      "sample": {
+        "card": {
+          "front": "Yaylak / kışlak",
+          "back": "Yazlık otlak / kışlık yerleşim"
+        },
+        "question": {
+          "stem": "Bir bozkır topluluğunun aynı güzergâhı her yıl izlediği, yazın yüksek otlaklara, kışın korunaklı vadilere döndüğü kaydediliyor. Hangi yorum uygundur?",
+          "choices": [
+            "Topluluk hiçbir doğal kaynağı gözetmeden rastgele yer değiştirmektedir.",
+            "Topluluğun bütün üyeleri tek bir kentte yıl boyunca kalıcı olarak yaşamaktadır.",
+            "Hareketlilik hayvancılığa bağlı mevsimlik kaynak yönetimidir.",
+            "Kullanılan güzergâh yalnızca deniz ticaretinin gereklerine göre belirlenmiştir.",
+            "Yerleşilecek yerin seçilmesinde iklimin ve mevsimlerin hiçbir etkisi yoktur."
+          ],
+          "solution": "Hareket, bozkır üretiminin düzenli bir parçasıdır.",
+          "answer": 2
+        }
+      }
+    },
+    {
+      "id": "kpss-cografya",
+      "title": "KPSS Coğrafya",
+      "subject": "Coğrafya",
+      "exam": "kpss",
+      "color": "#2BB673",
+      "description": "Türkiye’nin konumu, yer şekilleri, iklimi, nüfusu ve ekonomisi. Yer adı ve dağılış ezberi ağırlıklı kartlar.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 2,
+      "file": "dosyalar/kpss-cografya/v2.balpy",
+      "sizeBytes": 441967,
+      "sha256": "2bf94cac0e06e9bcb67ded50db9fc4ec326d7c643bdeeffe4f520f4bb245d1cf",
+      "topics": [
+        "Coğrafi konum > Türkiye’nin matematik konumu",
+        "Coğrafi konum > Göreceli konum ve sınırlar",
+        "Yer şekilleri > Jeolojik geçmiş ve kayaçlar",
+        "Yer şekilleri > İç kuvvetler, deprem ve volkanizma",
+        "Yer şekilleri > Akarsu ve karst şekilleri",
+        "Yer şekilleri > Rüzgâr, buzul ve kıyı şekilleri",
+        "Yer şekilleri > Türkiye’nin dağ, plato, ova ve geçitleri",
+        "İklim, su, toprak ve bitki > Türkiye’de iklim elemanları",
+        "İklim, su, toprak ve bitki > Türkiye’nin iklim tipleri",
+        "İklim, su, toprak ve bitki > Akarsular, göller ve yer altı suları",
+        "İklim, su, toprak ve bitki > Toprak tipleri ve erozyon",
+        "İklim, su, toprak ve bitki > Bitki örtüsü ve endemik türler",
+        "Nüfus ve yerleşme > Türkiye’de nüfusun dağılışı ve yapısı",
+        "Nüfus ve yerleşme > Türkiye’de nüfus politikaları",
+        "Nüfus ve yerleşme > Göç, kentleşme ve yerleşme",
+        "Ekonomik coğrafya > Tarım yöntemleri ve etkenleri",
+        "Ekonomik coğrafya > Tahıllar, sanayi bitkileri ve meyveler",
+        "Ekonomik coğrafya > Hayvancılık, ormancılık ve balıkçılık",
+        "Ekonomik coğrafya > Madenler",
+        "Ekonomik coğrafya > Enerji kaynakları",
+        "Ekonomik coğrafya > Sanayi tesisleri ve sanayi kolları",
+        "Ekonomik coğrafya > Ulaşım",
+        "Ekonomik coğrafya > Ticaret ve turizm",
+        "Bölgeler, afetler ve çevre > Bölgeler ve kalkınma projeleri",
+        "Bölgeler, afetler ve çevre > Afetler ve korunma",
+        "Bölgeler, afetler ve çevre > Çevre sorunları ve koruma"
+      ],
+      "counts": {
+        "notes": 26,
+        "cards": 393,
+        "questions": 205
+      },
+      "sample": {
+        "card": {
+          "front": "1° enlem farkı",
+          "back": "Yaklaşık 111 km"
+        },
+        "question": {
+          "stem": "A ve B aynı meridyende. A 8° güney, B 12° kuzey paralelindedir. Meridyen boyunca uzaklık yaklaşık kaç kilometredir?",
+          "choices": [
+            "444",
+            "1110",
+            "2220",
+            "1332",
+            "3330"
+          ],
+          "solution": "Meridyen yayı yaklaşık 2220 km'dir.",
+          "answer": 2
+        }
+      }
+    },
+    {
+      "id": "kpss-turkce",
+      "title": "KPSS Türkçe",
+      "subject": "Türkçe",
+      "exam": "kpss",
+      "color": "#FF9F43",
+      "description": "Sözcük ve cümle anlamı, paragraf, dil bilgisi, yazım-noktalama ve sözel mantık.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 2,
+      "file": "dosyalar/kpss-turkce/v2.balpy",
+      "sizeBytes": 406931,
+      "sha256": "cadb937b45ddb8b61f63a9148a3bc6c1f9b39ad72d84f7873639d59abcd6c1af",
+      "topics": [
+        "Sözcükte ve cümlede anlam > Sözcükte anlam",
+        "Sözcükte ve cümlede anlam > Sözcükler arası anlam ilişkileri",
+        "Sözcükte ve cümlede anlam > Deyim, atasözü ve özdeyiş",
+        "Sözcükte ve cümlede anlam > Cümlede anlam ve örtülü anlam",
+        "Sözcükte ve cümlede anlam > Neden, amaç, koşul ve cümle yorumlama",
+        "Paragraf > Konu, başlık ve ana düşünce",
+        "Paragraf > Yardımcı düşünceler ve seçenek denetimi",
+        "Paragraf > Paragrafta yapı, akış ve tamamlama",
+        "Paragraf > Anlatım biçimleri, düşünceyi geliştirme ve görsel okuma",
+        "Dil bilgisi > Ses bilgisi",
+        "Dil bilgisi > da, de, ki ve mi’nin yazımı",
+        "Dil bilgisi > Birleşik sözcükler ve yazım yanlışları",
+        "Dil bilgisi > Büyük harf, sayılar, kısaltmalar ve kesme",
+        "Dil bilgisi > Virgül ve noktalı virgül",
+        "Dil bilgisi > Diğer noktalama işaretleri",
+        "Dil bilgisi > Sözcük yapısı ve ekler",
+        "Dil bilgisi > İsim tamlamaları ve sıfatlar",
+        "Dil bilgisi > Zamir, zarf, edat ve bağlaç",
+        "Dil bilgisi > Fiilde kip, kişi ve yapı",
+        "Dil bilgisi > Fiilimsi ve fiil çatısı",
+        "Dil bilgisi > Cümlenin ögeleri",
+        "Dil bilgisi > Cümle türleri",
+        "Dil bilgisi > Anlatım bozuklukları",
+        "Sözel mantık > Sıralama, eşleştirme ve gruplama"
+      ],
+      "counts": {
+        "notes": 24,
+        "cards": 248,
+        "questions": 215
+      },
+      "sample": {
+        "card": {
+          "front": "Yan anlamın temel anlamla bağı",
+          "back": "Biçim veya işlev benzerliği"
+        },
+        "question": {
+          "stem": "‘Yazar bu yazısında eskinin hesabını kapatıyor.’ cümlesinde ‘kapatmak’ hangi anlamdadır?",
+          "choices": [
+            "Örtmek",
+            "Kilit vurmak",
+            "Borç almak",
+            "Bir dönemi sona erdirmek",
+            "Gizlice okumak"
+          ],
+          "solution": "Kapatmak, geçmişle ilgili bir süreci bitirmektir.",
+          "answer": 3
+        }
+      }
+    },
+    {
+      "id": "kpss-matematik",
+      "title": "KPSS Matematik",
+      "subject": "Matematik",
+      "exam": "kpss",
+      "color": "#559EFF",
+      "description": "Temel matematik, problemler ve geometri. Kural ve formül kartları, adım adım çözümlü sorular.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 1,
+      "file": "dosyalar/kpss-matematik/v1.balpy",
+      "sizeBytes": 499129,
+      "sha256": "1496e4f538ca16d756d895a949b31ad92b7a81080e1e25464901129489159e5c",
+      "topics": [
+        "Temel kavramlar > Sayı kümeleri ve işlem",
+        "Temel kavramlar > Tek-çift ve ardışık sayılar",
+        "Temel kavramlar > Basamak kavramı ve bölünebilme",
+        "Temel kavramlar > Asal sayılar, EBOB ve EKOK",
+        "Temel kavramlar > Rasyonel ve ondalık sayılar",
+        "Temel kavramlar > Basit eşitsizlikler ve mutlak değer",
+        "Temel kavramlar > Üslü sayılar",
+        "Temel kavramlar > Köklü sayılar",
+        "Temel kavramlar > Çarpanlara ayırma",
+        "Temel kavramlar > Oran-orantı ve denklemler",
+        "Problemler > Sayı ve kesir problemleri",
+        "Problemler > Yaş problemleri",
+        "Problemler > Yüzde, faiz, kâr-zarar ve karışım",
+        "Problemler > İşçi, hareket ve tarife problemleri",
+        "Problemler > Grafik, tablo ve veri",
+        "Problemler > Mantık, örüntü ve rutin olmayan problemler",
+        "Küme, fonksiyon ve olasılık > Kümeler",
+        "Küme, fonksiyon ve olasılık > Fonksiyonlar",
+        "Küme, fonksiyon ve olasılık > Permütasyon, kombinasyon ve olasılık",
+        "Geometri > Açılar ve üçgenler",
+        "Geometri > Dik üçgen ve özel üçgenler",
+        "Geometri > Açıortay, kenarortay, benzerlik ve alan",
+        "Geometri > Dörtgenler",
+        "Geometri > Çember ve daire",
+        "Geometri > Analitik düzlem ve katı cisimler"
+      ],
+      "counts": {
+        "notes": 25,
+        "cards": 308,
+        "questions": 276
+      },
+      "sample": {
+        "card": {
+          "front": "ℕ hangi sayı kümesidir?",
+          "back": "Doğal sayılar"
+        },
+        "question": {
+          "stem": "$x=-\\sqrt{81}+4$ sayısı aşağıdaki kümelerden hangilerinin elemanıdır?\nI. Doğal sayılar\nII. Tam sayılar\nIII. Rasyonel sayılar",
+          "choices": [
+            "Yalnız II",
+            "I ve II",
+            "II ve III",
+            "I ve III",
+            "I, II ve III"
+          ],
+          "solution": "x = −5 hem tam hem rasyonel sayıdır.",
+          "answer": 2
+        }
+      }
+    },
+    {
+      "id": "kpss-guncel",
+      "title": "KPSS Güncel Bilgiler",
+      "subject": "Güncel Bilgiler",
+      "exam": "kpss",
+      "color": "#14B8C4",
+      "description": "Aralık 2026 itibarıyla zirveler, miras, bilim-teknoloji, Nobel ve uluslararası örgütler.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 1,
+      "file": "dosyalar/kpss-guncel/v1.balpy",
+      "sizeBytes": 20385,
+      "sha256": "132ca986ef886849b3edb2e48e014481302318f805a9dc27c1251b01c3668c89",
+      "topics": [
+        "Türkiye ve dünya gündemi (Aralık 2026) > 2026 zirveleri ve toplantıları",
+        "Türkiye ve dünya gündemi (Aralık 2026) > UNESCO ve kültürel miras",
+        "Türkiye ve dünya gündemi (Aralık 2026) > 2026 Nobel Ödülleri",
+        "Türkiye ve dünya gündemi (Aralık 2026) > Bilim ve savunma teknolojisinde Türkiye",
+        "Türkiye ve dünya gündemi (Aralık 2026) > Uluslararası örgütler"
+      ],
+      "counts": {
+        "notes": 5,
+        "cards": 27,
+        "questions": 15
+      },
+      "sample": {
+        "card": {
+          "front": "2026 NATO Zirvesi’nin ev sahibi şehri",
+          "back": "Ankara"
+        },
+        "question": {
+          "stem": "2026 yılındaki NATO Zirvesi hangi şehirde yapılmıştır?",
+          "choices": [
+            "Vilnius",
+            "Ankara",
+            "Lahey",
+            "Antalya",
+            "İstanbul"
+          ],
+          "solution": "Temmuz 2026 NATO Zirvesi Ankara’da yapıldı.",
+          "answer": 1
+        }
+      }
+    },
+    {
+      "id": "kpss-ogretmenlik-egitim-bilimleri",
+      "title": "AGS Eğitim Bilimleri",
+      "subject": "Eğitim Bilimleri",
+      "exam": "kpss",
+      "color": "#8B5CF6",
+      "description": "AGS için eğitimin temelleri, Türk Millî Eğitim Sistemi, Maarif Modeli, gelişim ve öğrenme, ölçme, rehberlik.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 1,
+      "file": "dosyalar/kpss-ogretmenlik-egitim-bilimleri/v1.balpy",
+      "sizeBytes": 69926,
+      "sha256": "30184534b3e68931e0a7bc96b954987667bcdc8048741107890ac92d5cd61e57",
+      "topics": [
+        "Eğitimin temelleri > Eğitimin temel kavramları",
+        "Eğitimin temelleri > Eğitimin felsefi temelleri",
+        "Eğitimin temelleri > Toplumsal, ekonomik ve politik temeller",
+        "Eğitimin temelleri > Türk eğitim tarihi",
+        "Eğitimin temelleri > Türk Millî Eğitim Sistemi ve 1739",
+        "Eğitimin temelleri > Türkiye Yüzyılı Maarif Modeli",
+        "Gelişim ve öğrenme > Gelişim psikolojisi",
+        "Gelişim ve öğrenme > Davranışçı öğrenme",
+        "Gelişim ve öğrenme > Bilişsel ve yapılandırmacı öğrenme",
+        "Öğretim süreci > Öğretim ilke ve yöntemleri",
+        "Öğretim süreci > Program geliştirme",
+        "Öğretim süreci > Ölçme ve değerlendirme",
+        "Öğretim süreci > Rehberlik",
+        "Öğretim süreci > Sınıf yönetimi",
+        "Öğretim süreci > Eğitim teknolojileri ve etik"
+      ],
+      "counts": {
+        "notes": 15,
+        "cards": 101,
+        "questions": 49
+      },
+      "sample": {
+        "card": {
+          "front": "Ertürk’e göre eğitim",
+          "back": "Kendi yaşantısı yoluyla kasıtlı istendik davranış değişikliği"
+        },
+        "question": {
+          "stem": "Aşağıdakilerden hangisi informal eğitime örnektir?",
+          "choices": [
+            "Sürücü kursu dersi",
+            "Çocuğun arkadaşlarından yeni bir oyun öğrenmesi",
+            "Hizmet içi eğitim semineri",
+            "Liselerde matematik dersi",
+            "Halk eğitim merkezinde açılan dikiş kursu"
+          ],
+          "solution": "Gelişigüzel yaşantılar informal eğitimdir.",
+          "answer": 1
+        }
+      }
+    },
+    {
+      "id": "kpss-ogretmenlik-mevzuat",
+      "title": "AGS Mevzuat",
+      "subject": "Mevzuat",
+      "exam": "kpss",
+      "color": "#F59E0B",
+      "description": "AGS mevzuat: Anayasa ve insan hakları, 1739, 222 ve 7528 sayılı kanunlar.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 1,
+      "file": "dosyalar/kpss-ogretmenlik-mevzuat/v1.balpy",
+      "sizeBytes": 44457,
+      "sha256": "bb2cb2d91b34390e3f50cc0bb72a105cfbd4b04a385f5ccafc8acda2349309c0",
+      "topics": [
+        "Anayasa ve insan hakları > Anayasanın temel ilkeleri",
+        "Anayasa ve insan hakları > Anayasada eğitim ve haklar",
+        "Anayasa ve insan hakları > İnsan hakları belgeleri",
+        "1739 ve 222 sayılı kanunlar > 1739: amaç ve temel ilkeler",
+        "1739 ve 222 sayılı kanunlar > 1739: eğitim sisteminin yapısı",
+        "1739 ve 222 sayılı kanunlar > 222: zorunlu ilköğretim ve kayıt",
+        "1739 ve 222 sayılı kanunlar > 222: devam ve okul düzeni",
+        "7528 Öğretmenlik Mesleği Kanunu > Kanunun kapsamı ve hazırlık eğitimi",
+        "7528 Öğretmenlik Mesleği Kanunu > Disiplin, ödeme ve atama",
+        "7528 Öğretmenlik Mesleği Kanunu > Kariyer, yönetici ve Akademi"
+      ],
+      "counts": {
+        "notes": 10,
+        "cards": 65,
+        "questions": 31
+      },
+      "sample": {
+        "card": {
+          "front": "Yürürlükteki Anayasa’nın kabul yılı",
+          "back": "1982"
+        },
+        "question": {
+          "stem": "Aşağıdakilerden hangisi Anayasa’nın 2. maddesinde sayılan Cumhuriyet niteliklerinden değildir?",
+          "choices": [
+            "Demokratik",
+            "Sosyal",
+            "Liberal",
+            "Laik",
+            "Hukuk devleti"
+          ],
+          "solution": "Liberal ifadesi maddede yoktur.",
+          "answer": 2
+        }
+      }
+    },
+    {
+      "id": "kpss-dhbt-1",
+      "title": "DHBT · Temel Dini Bilgiler",
+      "subject": "Din Hizmetleri",
+      "exam": "kpss",
+      "color": "#059669",
+      "description": "DHBT temel dini bilgiler: inanç, ibadet, siyer ve ahlak.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 1,
+      "file": "dosyalar/kpss-dhbt-1/v1.balpy",
+      "sizeBytes": 25323,
+      "sha256": "c23e70c8764cefde8aa2722db791f1436cde9505a616868f700f156d58ce4d2d",
+      "topics": [
+        "İnanç > İman esasları ve temel kavramlar",
+        "İnanç > Melekler, kitaplar ve peygamberler",
+        "İbadet (Hanefi mezhebine göre) > Temizlik ve namaz",
+        "İbadet (Hanefi mezhebine göre) > Oruç, zekât, hac ve kurban",
+        "Siyer ve ahlak > Siyer",
+        "Siyer ve ahlak > İslam ahlakı"
+      ],
+      "counts": {
+        "notes": 6,
+        "cards": 46,
+        "questions": 18
+      },
+      "sample": {
+        "card": {
+          "front": "İmanın esas sayısı",
+          "back": "Altı"
+        },
+        "question": {
+          "stem": "Allah’ın varlığının başlangıcı olmaması hangi sıfattır?",
+          "choices": [
+            "Tekvin",
+            "Vahdaniyet",
+            "Kudret",
+            "Kıdem",
+            "Beka"
+          ],
+          "solution": "Kıdem.",
+          "answer": 3
+        }
+      }
+    },
+    {
+      "id": "kpss-ogretmenlik-oabt-sinif",
+      "title": "ÖABT · Sınıf Öğretmenliği Alan Eğitimi",
+      "subject": "Sınıf Öğretmenliği",
+      "exam": "kpss",
+      "color": "#A855F7",
+      "description": "ÖABT sınıf öğretmenliği alan eğitimi bölümü: okuma yazma, Türkçe, matematik, hayat bilgisi, fen ve sosyal öğretimi.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 1,
+      "file": "dosyalar/kpss-ogretmenlik-oabt-sinif/v1.balpy",
+      "sizeBytes": 21098,
+      "sha256": "8f01fac0f838d53ce549628f8fdae2980c575fab3b146fe8f832f57caf49831c",
+      "topics": [
+        "Dil öğretimi > İlk okuma yazma öğretimi",
+        "Dil öğretimi > Türkçe öğretimi",
+        "Matematik ve fen öğretimi > Matematik öğretimi",
+        "Matematik ve fen öğretimi > Fen öğretimi",
+        "Hayat bilgisi ve sosyal bilgiler öğretimi > Hayat bilgisi ve sosyal bilgiler öğretimi"
+      ],
+      "counts": {
+        "notes": 5,
+        "cards": 31,
+        "questions": 15
+      },
+      "sample": {
+        "card": {
+          "front": "Harften bütüne giden yöntem grubu",
+          "back": "Bireşim (sentez)"
+        },
+        "question": {
+          "stem": "Ses temelli ilk okuma yazma öğretiminde doğru sıralama hangisidir?",
+          "choices": [
+            "Hece, ses, cümle, kelime",
+            "Kelime, ses, hece, cümle",
+            "Cümle, kelime, hece, ses",
+            "Metin, cümle, kelime, ses",
+            "Ses, hece, kelime, cümle"
+          ],
+          "solution": "Ses birleştirilerek hece kurulur.",
+          "answer": 4
+        }
+      }
+    },
+    {
+      "id": "kpss-alan-uluslararasi-iliskiler",
+      "title": "KPSS Alan · Uluslararası İlişkiler",
+      "subject": "Uluslararası İlişkiler",
+      "exam": "kpss",
+      "color": "#6366F1",
+      "description": "KPSS alan bilgisi uluslararası ilişkiler: kuramlar, siyasi tarih, örgütler, uluslararası hukuk, Türk dış politikası.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 4,
+      "file": "dosyalar/kpss-alan-uluslararasi-iliskiler/v4.balpy",
+      "sizeBytes": 54074,
+      "sha256": "afbb120e9c645abede000565f456363e1cdbd6a0a9fa63cafa77f8ab987e0e52",
+      "topics": [
+        "Kuram ve tarih > Uluslararası ilişkiler kuramları",
+        "Kuram ve tarih > Siyasi tarih",
+        "Örgütler ve hukuk > Uluslararası örgütler",
+        "Örgütler ve hukuk > Uluslararası hukuk",
+        "Türk dış politikası > Türk dış politikası",
+        "Güncel uluslararası sorunlar > Küresel güvenlik sorunları",
+        "Güncel uluslararası sorunlar > Küresel ekonomi, çevre ve enerji"
+      ],
+      "counts": {
+        "notes": 7,
+        "cards": 51,
+        "questions": 60
+      },
+      "sample": {
+        "card": {
+          "front": "Siyasal realizmin klasik ismi",
+          "back": "Morgenthau"
+        },
+        "question": {
+          "stem": "Devletin güç ve ulusal çıkar peşinde olduğunu “Uluslar Arasında Politika” eserinde savunan kimdir?",
+          "choices": [
+            "Hans Morgenthau",
+            "Robert Keohane",
+            "Alexander Wendt",
+            "Immanuel Wallerstein",
+            "Woodrow Wilson"
+          ],
+          "solution": "Politics Among Nations.",
+          "answer": 0
+        }
+      }
+    },
+    {
+      "id": "kpss-alan-kamu-yonetimi",
+      "title": "KPSS Alan · Kamu Yönetimi",
+      "subject": "Kamu Yönetimi",
+      "exam": "kpss",
+      "color": "#3B82F6",
+      "description": "KPSS alan bilgisi kamu yönetimi: yönetim bilimi, Türk idare yapısı, yerel yönetimler, siyaset bilimi, kentleşme.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 3,
+      "file": "dosyalar/kpss-alan-kamu-yonetimi/v3.balpy",
+      "sizeBytes": 59356,
+      "sha256": "401f099fd841a3598334bf202fff4b33e372fb0be0451b44c89db3218415c1da",
+      "topics": [
+        "Yönetim bilimi > Kamu yönetimi düşüncesi",
+        "Yönetim bilimi > Bürokrasi kuramları",
+        "Türk kamu yönetimi > Merkezî idare ve denetim kurumları",
+        "Türk kamu yönetimi > Yerel yönetimler",
+        "Siyaset bilimi ve kent > Siyaset bilimi",
+        "Siyaset bilimi ve kent > Kentleşme ve çevre",
+        "Türk siyasal hayatı > Osmanlı’dan 1960’a",
+        "Türk siyasal hayatı > 1960 sonrası siyasal hayat"
+      ],
+      "counts": {
+        "notes": 8,
+        "cards": 53,
+        "questions": 67
+      },
+      "sample": {
+        "card": {
+          "front": "Siyaset-yönetim ayrımı",
+          "back": "Woodrow Wilson"
+        },
+        "question": {
+          "stem": "Kamu yönetiminin ayrı bir inceleme alanı olmasını 1887’de savunan düşünür kimdir?",
+          "choices": [
+            "Herbert Simon",
+            "Woodrow Wilson",
+            "Frank Goodnow",
+            "Max Weber",
+            "Dwight Waldo"
+          ],
+          "solution": "The Study of Administration.",
+          "answer": 1
+        }
+      }
+    },
+    {
+      "id": "kpss-alan-calisma-ekonomisi",
+      "title": "KPSS Alan · Çalışma Ekonomisi",
+      "subject": "Çalışma Ekonomisi",
+      "exam": "kpss",
+      "color": "#F97316",
+      "description": "KPSS alan bilgisi çalışma ekonomisi: emek piyasası, iş hukuku, sendika ve toplu pazarlık, sosyal güvenlik ve sosyal politika.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 3,
+      "file": "dosyalar/kpss-alan-calisma-ekonomisi/v3.balpy",
+      "sizeBytes": 63021,
+      "sha256": "62df033d0f059311b5e5c8b1a42f8630235db1784a9c7ada2908ac07cb0cb2a2",
+      "topics": [
+        "Emek piyasası > İstihdam ve işsizlik",
+        "Emek piyasası > Ücret kuramları",
+        "İş ve sendika hukuku > Bireysel iş hukuku (4857)",
+        "İş ve sendika hukuku > Sendika, toplu pazarlık ve grev",
+        "Sosyal güvenlik ve politika > Sosyal güvenlik",
+        "Sosyal güvenlik ve politika > Sosyal politika",
+        "Çalışma psikolojisi ve sosyolojisi > Çalışma psikolojisi",
+        "Çalışma psikolojisi ve sosyolojisi > Çalışma sosyolojisi"
+      ],
+      "counts": {
+        "notes": 8,
+        "cards": 57,
+        "questions": 72
+      },
+      "sample": {
+        "card": {
+          "front": "İşgücü",
+          "back": "İstihdam + işsiz"
+        },
+        "question": {
+          "stem": "İstihdam 27 milyon, işsiz 3 milyon ise işsizlik oranı yüzde kaçtır?",
+          "choices": [
+            "90",
+            "3",
+            "11,1",
+            "9",
+            "10"
+          ],
+          "solution": "3/30 = %10.",
+          "answer": 4
+        }
+      }
+    },
+    {
+      "id": "kpss-alan-muhasebe",
+      "title": "KPSS Alan · Muhasebe",
+      "subject": "Muhasebe",
+      "exam": "kpss",
+      "color": "#14B8A6",
+      "description": "KPSS alan bilgisi muhasebe: temel kavramlar, hesap işleyişi, Tekdüzen Hesap Planı, dönem sonu, mali tablolar ve maliyet.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 3,
+      "file": "dosyalar/kpss-alan-muhasebe/v3.balpy",
+      "sizeBytes": 60810,
+      "sha256": "87e7ea9359b520ccc0ecf09453f9150fda26e700b962183c65d36e087c0d6475",
+      "topics": [
+        "Genel muhasebe > Temel denklik ve kavramlar",
+        "Genel muhasebe > Hesapların işleyişi",
+        "Genel muhasebe > Tekdüzen Hesap Planı",
+        "Genel muhasebe > Dönem sonu işlemleri",
+        "Mali tablolar ve analiz > Bilanço ve gelir tablosu",
+        "Maliyet muhasebesi > Maliyet muhasebesi",
+        "Mali analiz > Mali tablolar analizi",
+        "Mali analiz > Nakit akış tablosu"
+      ],
+      "counts": {
+        "notes": 8,
+        "cards": 59,
+        "questions": 68
+      },
+      "sample": {
+        "card": {
+          "front": "Temel muhasebe denklemi",
+          "back": "Varlık = Yabancı kaynak + Öz kaynak"
+        },
+        "question": {
+          "stem": "Varlıkları 800.000 TL, öz kaynakları 300.000 TL olan işletmenin yabancı kaynakları kaç TL’dir?",
+          "choices": [
+            "1.100.000",
+            "800.000",
+            "500.000",
+            "200.000",
+            "300.000"
+          ],
+          "solution": "800 - 300 = 500 bin.",
+          "answer": 2
+        }
+      }
+    },
+    {
+      "id": "kpss-alan-maliye",
+      "title": "KPSS Alan · Maliye",
+      "subject": "Maliye",
+      "exam": "kpss",
+      "color": "#EF4444",
+      "description": "KPSS alan bilgisi maliye: kamu maliyesi, harcama, gelir, vergi hukuku, bütçe ve borçlanma.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 3,
+      "file": "dosyalar/kpss-alan-maliye/v3.balpy",
+      "sizeBytes": 61197,
+      "sha256": "d7c0ce741e8cc8aa7cb0acfc2ec363ad6acc9b3163d5529c9b578f6358dab66c",
+      "topics": [
+        "Kamu maliyesi > Temel kavramlar ve maliye politikası",
+        "Kamu maliyesi > Kamu harcamaları",
+        "Kamu gelirleri ve vergi > Kamu gelirleri ve vergi ilkeleri",
+        "Kamu gelirleri ve vergi > Vergi hukuku ve vergilendirme süreci",
+        "Kamu gelirleri ve vergi > Türk vergi sistemi",
+        "Bütçe ve borçlanma > Devlet bütçesi",
+        "Bütçe ve borçlanma > Devlet borçlanması",
+        "Vergi yargısı > Vergi uyuşmazlıkları ve yargı yolu",
+        "Yerel yönetimler maliyesi > Yerel yönetim gelirleri ve mali tevzin"
+      ],
+      "counts": {
+        "notes": 9,
+        "cards": 57,
+        "questions": 66
+      },
+      "sample": {
+        "card": {
+          "front": "Kamu maliyesinin üç işlevi",
+          "back": "Kaynak dağılımı, gelir dağılımı, istikrar"
+        },
+        "question": {
+          "stem": "Kamu harcamalarının savaş ve kriz dönemlerinde sıçrayarak arttığını savunan görüş hangisidir?",
+          "choices": [
+            "Peacock-Wiseman",
+            "Lerner",
+            "Baumol",
+            "Wagner",
+            "Laffer"
+          ],
+          "solution": "Kriz sonrası eski düzeye dönmez.",
+          "answer": 0
+        }
+      }
+    },
+    {
+      "id": "kpss-alan-istatistik",
+      "title": "KPSS Alan · İstatistik",
+      "subject": "İstatistik",
+      "exam": "kpss",
+      "color": "#06B6D4",
+      "description": "KPSS alan bilgisi istatistik: betimsel istatistik, olasılık, dağılımlar, tahmin, hipotez testi, regresyon ve indeks.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 3,
+      "file": "dosyalar/kpss-alan-istatistik/v3.balpy",
+      "sizeBytes": 63770,
+      "sha256": "e4c0ea2ece62f82571c7905a3cef86210a010ca10748496c989222918a1a6690",
+      "topics": [
+        "Betimsel istatistik > Veri ve merkezî eğilim",
+        "Betimsel istatistik > Değişkenlik ölçüleri",
+        "Olasılık > Olasılık kuralları",
+        "Olasılık > Olasılık dağılımları",
+        "Çıkarımsal istatistik > Örnekleme ve tahmin",
+        "Çıkarımsal istatistik > Hipotez testi",
+        "İlişki, zaman serisi ve indeks > Korelasyon ve regresyon",
+        "İlişki, zaman serisi ve indeks > Zaman serisi ve indeks",
+        "İleri yöntemler > Varyans analizi ve deney tasarımı",
+        "İleri yöntemler > Parametrik olmayan testler",
+        "İleri yöntemler > Çok değişkenli analizler",
+        "Yöneylem araştırması > Doğrusal programlama ve yöneylem"
+      ],
+      "counts": {
+        "notes": 12,
+        "cards": 74,
+        "questions": 65
+      },
+      "sample": {
+        "card": {
+          "front": "Anakütle ölçüsüne verilen ad",
+          "back": "Parametre"
+        },
+        "question": {
+          "stem": "3, 5, 5, 8, 9 dizisinin medyanı kaçtır?",
+          "choices": [
+            "8",
+            "3",
+            "7",
+            "5",
+            "6"
+          ],
+          "solution": "Üçüncü değer 5.",
+          "answer": 3
+        }
+      }
+    },
+    {
+      "id": "kpss-alan-iktisat",
+      "title": "KPSS Alan · İktisat",
+      "subject": "İktisat",
+      "exam": "kpss",
+      "color": "#10B981",
+      "description": "KPSS alan bilgisi iktisat: mikro, makro, para, uluslararası iktisat, büyüme ve Türkiye ekonomisi.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 3,
+      "file": "dosyalar/kpss-alan-iktisat/v3.balpy",
+      "sizeBytes": 74114,
+      "sha256": "d3d277f9f22593eb2a44f7243b918bfa547077b084abfc04f37bf1f9ebb93bf2",
+      "topics": [
+        "Mikro iktisat > Temel kavramlar, arz ve talep",
+        "Mikro iktisat > Esneklik ve tüketici dengesi",
+        "Mikro iktisat > Üretim ve maliyet",
+        "Mikro iktisat > Piyasa yapıları",
+        "Mikro iktisat > Faktör piyasası ve refah",
+        "Makro iktisat > Milli gelir",
+        "Makro iktisat > Gelir belirlenmesi ve maliye",
+        "Makro iktisat > Para ve para politikası",
+        "Makro iktisat > Enflasyon, işsizlik ve okullar",
+        "Uluslararası iktisat ve kalkınma > Dış ticaret ve döviz",
+        "Uluslararası iktisat ve kalkınma > Büyüme, kalkınma ve Türkiye ekonomisi",
+        "IS-LM modeli > IS-LM ve politikalar",
+        "İktisadi düşünce tarihi > İktisadi düşünce okulları"
+      ],
+      "counts": {
+        "notes": 13,
+        "cards": 95,
+        "questions": 68
+      },
+      "sample": {
+        "card": {
+          "front": "Vazgeçilen en iyi alternatif",
+          "back": "Fırsat maliyeti"
+        },
+        "question": {
+          "stem": "Aşağıdakilerden hangisi talep eğrisini kaydırmaz?",
+          "choices": [
+            "Tüketici sayısı",
+            "Tüketici geliri",
+            "Zevk ve tercihler",
+            "İkame malın fiyatı",
+            "Malın kendi fiyatındaki değişme"
+          ],
+          "solution": "Kendi fiyatı miktarı değiştirir.",
+          "answer": 4
+        }
+      }
+    },
+    {
+      "id": "kpss-alan-hukuk",
+      "title": "KPSS Alan · Hukuk",
+      "subject": "Hukuk",
+      "exam": "kpss",
+      "color": "#8B5CF6",
+      "description": "KPSS alan bilgisi hukuk: anayasa, idare, idari yargı, ceza, medeni, borçlar, ticaret, icra-iflas.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 3,
+      "file": "dosyalar/kpss-alan-hukuk/v3.balpy",
+      "sizeBytes": 77527,
+      "sha256": "5394bee3f0731199be438ad669b075231566fdfd834c24a37465e76feba3c304",
+      "topics": [
+        "Anayasa hukuku > Anayasanın ilkeleri ve temel haklar",
+        "Anayasa hukuku > Yasama",
+        "Anayasa hukuku > Yürütme ve yargı",
+        "İdare hukuku > İdari teşkilat",
+        "İdare hukuku > İdari işlem, görevliler ve sorumluluk",
+        "İdari yargı > İdari yargılama",
+        "Ceza hukuku > Suç ve cezanın genel ilkeleri",
+        "Ceza hukuku > Cezalar ve özel suçlar",
+        "Medeni hukuk > Kişiler hukuku",
+        "Medeni hukuk > Aile, miras ve eşya",
+        "Borçlar hukuku > Borcun kaynakları ve sözleşme",
+        "Borçlar hukuku > Borcun ifası ve sona ermesi",
+        "Ticaret ve icra hukuku > Ticaret hukuku",
+        "Ticaret ve icra hukuku > İcra ve iflas"
+      ],
+      "counts": {
+        "notes": 14,
+        "cards": 104,
+        "questions": 71
+      },
+      "sample": {
+        "card": {
+          "front": "Anayasayı ilk kez yapan güç",
+          "back": "Asli kurucu iktidar"
+        },
+        "question": {
+          "stem": "Temel hakların olağanüstü hâlde dahi dokunulamayan alanına hangisi girer?",
+          "choices": [
+            "Masumiyet karinesi",
+            "Basın özgürlüğü",
+            "Toplantı hakkı",
+            "Mülkiyet hakkı",
+            "Seyahat özgürlüğü"
+          ],
+          "solution": "Suçluluğu mahkeme kararıyla sabit olana kadar kimse suçlu sayılamaz.",
+          "answer": 0
+        }
+      }
+    },
+    {
+      "id": "kpss-alan-isletme",
+      "title": "KPSS Alan · İşletme",
+      "subject": "İşletme",
+      "exam": "kpss",
+      "color": "#0EA5E9",
+      "description": "KPSS alan bilgisi işletme: yönetim ve organizasyon, üretim, pazarlama, finans ve insan kaynakları.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 3,
+      "file": "dosyalar/kpss-alan-isletme/v3.balpy",
+      "sizeBytes": 53693,
+      "sha256": "966508eedae1e6a08015bd6d68796a0e544ac85601becb91c205a38a6dd785ad",
+      "topics": [
+        "İşletme ve çevresi > Temel kavramlar ve işletme türleri",
+        "Yönetim ve organizasyon > Yönetim düşüncesi",
+        "Yönetim ve organizasyon > Planlama, örgütleme ve denetim",
+        "Yönetim ve organizasyon > Motivasyon ve liderlik",
+        "İşletme işlevleri > Üretim yönetimi",
+        "İşletme işlevleri > Pazarlama",
+        "İşletme işlevleri > Finansal yönetim",
+        "İşletme işlevleri > İnsan kaynakları"
+      ],
+      "counts": {
+        "notes": 8,
+        "cards": 54,
+        "questions": 60
+      },
+      "sample": {
+        "card": {
+          "front": "Çıktı / girdi oranı",
+          "back": "Verimlilik"
+        },
+        "question": {
+          "stem": "Büyük bir ihaleyi birlikte yapmak için firmaların geçici olarak bir araya gelmesi nedir?",
+          "choices": [
+            "Holding",
+            "Franchising",
+            "Konsorsiyum",
+            "Kartel",
+            "Füzyon"
+          ],
+          "solution": "Belirli işe özgü geçici birlik.",
+          "answer": 2
+        }
+      }
+    },
+    {
+      "id": "kpss-dhbt-2",
+      "title": "DHBT · Alan Bilgisi",
+      "subject": "Din Hizmetleri",
+      "exam": "kpss",
+      "color": "#0D9488",
+      "description": "DHBT alan bilgisi: tefsir, hadis, fıkıh, akaid ve kelam, İslam tarihi, dinler ve mezhepler tarihi, dinî hitabet ve temel Arapça.",
+      "updated": "2026-12-22",
+      "status": "published",
+      "version": 3,
+      "file": "dosyalar/kpss-dhbt-2/v3.balpy",
+      "sizeBytes": 58086,
+      "sha256": "1d28fd59365303cabb4ec664892c86015cca40d10fd6e990b7e86838e77251cf",
+      "topics": [
+        "Kur’an ilimleri > Kur’an tarihi ve kavramları",
+        "Kur’an ilimleri > Tecvid",
+        "Kur’an ilimleri > Tefsir",
+        "Hadis > Hadis usulü ve kaynakları",
+        "Fıkıh > Fıkıh usulü ve mezhepler",
+        "Temel Arapça > Temel Arapça dil bilgisi",
+        "Akaid ve kelam > Kelam ilmi ve itikadî mezhepler",
+        "İslam tarihi > Dört halife, Emevîler ve Abbâsîler",
+        "Dinler ve mezhepler tarihi > Dinler tarihi ve İslam mezhepleri",
+        "Dinî hitabet > Hitabet, hutbe ve vaaz"
+      ],
+      "counts": {
+        "notes": 10,
+        "cards": 70,
+        "questions": 60
+      },
+      "sample": {
+        "card": {
+          "front": "Sure sayısı",
+          "back": "114"
+        },
+        "question": {
+          "stem": "Başında besmele bulunmayan sure hangisidir?",
+          "choices": [
+            "İhlas",
+            "Tevbe",
+            "Yasin",
+            "Neml",
+            "Fatiha"
+          ],
+          "solution": "Tevbe.",
+          "answer": 1
+        }
+      }
+    },
+    {
+      "id": "lgs-matematik-carpanlar-katlar",
+      "title": "LGS Matematik · Çarpanlar ve Katlar",
+      "exam": "lgs",
+      "subject": "Matematik",
+      "color": "#559EFF",
+      "description": "Asal çarpanlar, EBOB ve EKOK, aralarında asal sayılar. Günlük hayat problemleriyle sorular.",
+      "topics": [
+        "Çarpanlar",
+        "Asal çarpanlara ayırma",
+        "EBOB ve EKOK",
+        "Aralarında asal sayılar"
+      ],
+      "updated": "2026-12-09",
+      "sample": {
+        "card": {
+          "front": "EBOB(12, 18) = ?",
+          "back": "6"
+        },
+        "question": {
+          "stem": "24 ve 36 sayılarının EKOK'u kaçtır?",
+          "choices": [
+            "12",
+            "48",
+            "72",
+            "144"
+          ],
+          "answer": 2,
+          "solution": "24 = 2³·3, 36 = 2²·3² → EKOK = 2³·3² = 72"
+        }
+      },
+      "status": "preview"
+    },
+    {
+      "id": "lgs-fen-dna-genetik",
+      "title": "LGS Fen · DNA ve Genetik Kod",
+      "exam": "lgs",
+      "subject": "Fen Bilimleri",
+      "color": "#C2E35A",
+      "description": "DNA'nın yapısı, eşlenmesi, gen ve kromozom ilişkisi, mutasyon ve modifikasyon.",
+      "topics": [
+        "DNA'nın yapısı",
+        "DNA eşlenmesi",
+        "Gen ve kromozom",
+        "Mutasyon ve modifikasyon"
+      ],
+      "updated": "2026-11-29",
+      "sample": {
+        "card": {
+          "front": "DNA'nın yapı birimi",
+          "back": "Nükleotit: fosfat, deoksiriboz şekeri ve organik baz."
+        },
+        "question": {
+          "stem": "DNA'da adenin bazı hangi bazla eşleşir?",
+          "choices": [
+            "Guanin",
+            "Sitozin",
+            "Timin",
+            "Urasil"
+          ],
+          "answer": 2,
+          "solution": "DNA'da A–T, G–C eşleşir. Urasil RNA'da bulunur."
+        }
+      },
+      "status": "preview"
+    },
+    {
+      "id": "lgs-inkilap-bir-kahraman-doguyor",
+      "title": "LGS İnkılap Tarihi · Bir Kahraman Doğuyor",
+      "exam": "lgs",
+      "subject": "İnkılap Tarihi",
+      "color": "#FFCF5C",
+      "description": "Mustafa Kemal'in çocukluğu, eğitim hayatı ve fikir hayatını etkileyen olaylar.",
+      "topics": [
+        "Avrupa'daki gelişmeler",
+        "Mustafa Kemal'in çocukluğu",
+        "Eğitim hayatı",
+        "Fikir hayatı"
+      ],
+      "updated": "2026-11-24",
+      "sample": {
+        "card": {
+          "front": "Mustafa Kemal'in doğduğu şehir",
+          "back": "Selanik (1881)"
+        },
+        "question": {
+          "stem": "Mustafa Kemal'e “Kemal” adını kim vermiştir?",
+          "choices": [
+            "Matematik öğretmeni Mustafa Bey",
+            "Babası Ali Rıza Efendi",
+            "Annesi Zübeyde Hanım",
+            "Arkadaşı Ömer Naci"
+          ],
+          "answer": 0,
+          "solution": "Selanik Askerî Rüştiyesi'ndeki matematik öğretmeni bu adı verdi."
+        }
+      },
+      "status": "preview"
+    },
+    {
+      "id": "lgs-turkce-fiilimsiler",
+      "title": "LGS Türkçe · Fiilimsiler",
+      "exam": "lgs",
+      "subject": "Türkçe",
+      "color": "#FF6B6B",
+      "description": "İsim-fiil, sıfat-fiil ve zarf-fiil ekleri; cümlede fiilimsiyi bulma.",
+      "topics": [
+        "İsim-fiiller",
+        "Sıfat-fiiller",
+        "Zarf-fiiller",
+        "Fiilimsi ile çekimli fiil farkı"
+      ],
+      "updated": "2026-11-21",
+      "sample": {
+        "card": {
+          "front": "Fiilimsi türleri",
+          "back": "İsim-fiil, sıfat-fiil, zarf-fiil"
+        },
+        "question": {
+          "stem": "“Koşarak gelen çocuk kapıyı açtı.” cümlesinde kaç fiilimsi vardır?",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1,
+          "solution": "“koşarak” zarf-fiil, “gelen” sıfat-fiildir; “açtı” çekimli fiildir."
+        }
+      },
+      "status": "preview"
+    },
+    {
+      "id": "lgs-ingilizce-friendship",
+      "title": "LGS İngilizce · Friendship",
+      "exam": "lgs",
+      "subject": "İngilizce",
+      "color": "#7B8CFF",
+      "description": "Arkadaşlık temalı kelimeler, kalıplar ve davet etme-kabul etme cümleleri.",
+      "topics": [
+        "Kelimeler",
+        "Kalıplar",
+        "Davet ve kabul",
+        "Okuma parçaları"
+      ],
+      "updated": "2026-11-19",
+      "sample": {
+        "card": {
+          "front": "count on (someone)",
+          "back": "Birine güvenmek, bel bağlamak."
+        },
+        "question": {
+          "stem": "“A true friend always ___ your secrets.”",
+          "choices": [
+            "keeps",
+            "makes",
+            "tells",
+            "breaks"
+          ],
+          "answer": 0,
+          "solution": "keep a secret: sır saklamak."
+        }
+      },
+      "status": "preview"
+    }
+  ],
+  "note": "Önizlemeler yalnız örnek içerik taşır. Yayımlanmış paketleri Balpy yayın aracı hazırlar."
+}

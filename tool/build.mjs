@@ -193,7 +193,7 @@ function head({ title, description, url, type = 'website', extra = '', robots = 
 }
 
 const topNav = [
-  { key: 'home', href: '/', label: 'Ana sayfa' },
+  { key: 'home', href: '/', label: 'Kitaplık' },
   { key: 'hub', href: '/rehber/', label: 'Rehber' },
   { key: 'ilk-adimlar', href: '/rehber/ilk-adimlar/', label: 'İlk adımlar' },
   { key: 'ai', href: '/rehber/ai/', label: 'Ai ile çalışma' },
@@ -230,7 +230,7 @@ ${group.pages.map((page) => `          <li><a class="nav-link${tone(page)}" href
       <div class="sidebar-head"><a class="brand" href="/"><img src="/assets/brand/balpy-mark-96.png" alt="" width="34" height="34">Balpy</a><button class="icon-button" type="button" data-nav-close aria-label="Menüyü kapat">${icon('close')}</button></div>
       <div class="nav-group nav-site">
         <ul>
-          <li><a class="nav-link" href="/">${icon('home')}Ana sayfa</a></li>
+          <li><a class="nav-link" href="/">${icon('home')}Kitaplık</a></li>
           <li><a class="nav-link" href="/rehber/"${currentSlug === 'hub' ? ' aria-current="page"' : ''}>${icon('compass')}Rehber girişi</a></li>
         </ul>
       </div>
@@ -514,7 +514,6 @@ await writeFile(path.join(guideDir, 'index.html'), hubPage(), 'utf8');
 await writeFile(path.join(guideDir, 'arama.json'), `${JSON.stringify(searchIndex)}\n`, 'utf8');
 
 const standalone = [
-  { file: 'ana-sayfa.html', out: 'index.html', url: '/', current: 'home', kind: 'home' },
   { file: '404.html', out: '404.html', url: '/404.html', current: '', kind: 'notfound' },
   { file: 'gizlilik-politikasi.html', out: 'gizlilik-politikasi/index.html', url: '/gizlilik-politikasi/', current: '', kind: 'legal' },
   { file: 'hesap-silme.html', out: 'hesap-silme/index.html', url: '/hesap-silme/', current: '', kind: 'legal' },

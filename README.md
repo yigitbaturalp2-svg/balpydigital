@@ -1,6 +1,6 @@
 # balpydigital.com
 
-Balpy'nin tanıtım sitesi ve kullanım rehberi. GitHub Pages bu deponun `main`
+Balpy Kitaplık (ana sayfa) ve kullanım rehberi. GitHub Pages bu deponun `main`
 dalını olduğu gibi yayınlar; sunucuda derleme yoktur.
 
 ## Adresler
@@ -9,7 +9,8 @@ Uygulama şu adreslere bağlanır; değiştirilmez:
 
 | Adres | Kullanan |
 | --- | --- |
-| `/` | Ayarlar → Balpy web sitesi; Koleksiyonlar boş ekranı → Kullanımı öğren |
+| `/` | Kitaplık; Ayarlar → Balpy web sitesi |
+| `/kutuphane/katalog.json` | Kitaplık sayfası ve uygulamanın Hazır koleksiyonlar ekranı |
 | `/rehber/#ai` | Ai ayarları → Web sitemizden oku (`/rehber/ai/` sayfasına yönlenir) |
 | `/gizlilik-politikasi/` | Ayarlar, Play Console |
 | `/hesap-silme/` | Ayarlar, Play Console |
@@ -24,15 +25,40 @@ listesinde tutulur (ör. `genel` → `hedefler`).
 ```
 _kaynak/rehber.json          gruplar, sayfa sırası, başlık, özet, simge, arama sözcükleri
 _kaynak/rehber/<adres>.html  rehber sayfalarının içeriği (HTML parçası)
-_kaynak/sayfalar/*.html      ana sayfa, 404, gizlilik ve hesap silme
+_kaynak/sayfalar/*.html      404, gizlilik ve hesap silme
 tool/build.mjs               derleme aracı (bağımlılık yok, Node 20+)
 site.css, site.js            bütün sayfaların ortak stili ve davranışı
+index.html, kitaplik.css,
+kitaplik.js                  Kitaplık; elle yazılmış, derleme aracı dokunmaz
+kutuphane/katalog.json       koleksiyon kataloğu (site ve uygulama ortak)
+kutuphane/dosyalar/*.balpy   koleksiyon dosyaları
 sifre-yenile/                elle yazılmış; derleme aracı dokunmaz
 ```
 
 Alt çizgiyle başlayan klasörleri GitHub Pages yayınlamaz. `rehber/`,
-`index.html`, `404.html`, `gizlilik-politikasi/`, `hesap-silme/` ve
+`404.html`, `gizlilik-politikasi/`, `hesap-silme/` ve
 `sitemap.xml` üretilir; elle değiştirilmez.
+
+## Kitaplık
+
+Balpy ana deposunda `assets/library_preview/katalog.json` ve yanındaki ders dosyaları kaynaktır. Site klasöründe `npm run kitaplik` kaynak paketleri eşitler. `npm run kitaplik:kontrol` yalnız farkları ve dosya sınırlarını denetler. `npm run build` önce eşitlemeyi çalıştırır. Site tek başına indirildiyse bu son komut mevcut yerel paketleri doğrular. GitHub Pages derleme çalıştırmadığı için katalog ve dosyalar birlikte gönderilir.
+
+Eski sürüm dosyaları saklanır. İçerik değiştirilirken uygulama kataloğundaki sürümü yükselt ve dosya yolu, bayt boyutu, örnek ve SHA-256 değerini güncelle. Aynı sürümün üzerine yazılmaz. Yayındaki satırlar uygulama kataloğundan gelir. Web önizlemeleri ve sınav bilgisi korunur. Yeni sınav eklenirse önce webdeki exams listesine tanımla. Katalog en fazla 1 MiB, tek paket en fazla 5 MiB olabilir.
+
+Balpy kökünde `fvm dart tool/kitaplik.dart paket-kontrol` ve `fvm dart tool/kitaplik.dart kontrol scratch/balpydigital_web_guide` çalıştır. Bu işlemler internete gönderim yapmaz ve öğrencilerin kurduğu kopyaları değiştirmez.
+
+Koleksiyon bağlantısı `/#k/<id>` biçimindedir. Derslerde `code` alanı bulunmaz.
+Bağımsız alıştırma setinde `code`, setin kendi `id` değerinin büyük harfli
+biçimidir. `family` alanını boş bırak veya setin kendi kimliğini kullan.
+Sınav ve ders bilgileri süzme içindir. Arama sonuçlarında kodlu set varsa
+ayrı **Alıştırmalar** bölümünde görünür. Soru sayısı sabit değildir.
+Örnek kart ve soru tarayıcıda denenebilir. Çizim gerektiren sorularda aynı paketten metinle çözülebilen bir örnek seçilir. Sonuçlar kaydedilmez.
+
+Uygulama varsayılan olarak gömülü kopyayı okur. Canlı katalog için `--dart-define=BALPY_LIBRARY_LIVE=true`, release kipinde ayrıca `--dart-define=BALPY_LIBRARY=true` gerekir. Uyumlu sürüm dağıtılıp
+telefonda doğrulanınca katalogdaki `appLinksEnabled` açılır. O zamana
+kadar alıştırma setleri için Kitaplık aramasına yapıştırılacak kod gösterilir. Bağlantı yalnız koleksiyon kodunu taşır
+(`com.balpy.app://open?v=1&kind=library&id=<id>`).
+Dosyadan elle aktarma her seferinde ayrı kopya oluşturur.
 
 ## İçerik yazmak
 

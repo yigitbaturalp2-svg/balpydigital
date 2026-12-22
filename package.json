@@ -2,6 +2,13 @@
   "name": "balpy-web",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=20" },
-  "scripts": { "build": "node tool/build.mjs" }
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "kitaplik": "node tool/sync-library.mjs",
+    "kitaplik:kontrol": "node tool/sync-library.mjs --check",
+    "prebuild": "node tool/sync-library.mjs --build",
+    "build": "node tool/build.mjs"
+  }
 }
